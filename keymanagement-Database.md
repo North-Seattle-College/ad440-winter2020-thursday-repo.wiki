@@ -13,6 +13,7 @@ property_country)
 
 **keybundle **references property_id, on deleting property_id the deletion will not cascade down to lessen the chance of user error and possible disastrous data loss.
 
+
 Both **keybundle** and **mykey** have default values: 
 * default keyholder is is keyholder_id=1 (that would be the owner in mock data) 
 * default status="checked in".

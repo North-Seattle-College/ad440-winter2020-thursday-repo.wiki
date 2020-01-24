@@ -1,3 +1,8 @@
+# link to API Gateway
+[ https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/Feature](Feature branch)
+[ https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev](dev branch)
+[ https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/prod](prod branch)
+
 API Gateway is used for creating, publishing, maintaining, monitoring, and securing REST APIs at any scale. API developers can create APIs that access AWS backend resources (DB, Lambda, etc.)
 
 API Gateway creates REST APIs that are HTTP-based, Adhere to the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) protocol with stateless client-server communication.
@@ -64,10 +69,11 @@ This section will be filled in the future.
 ## Script Method
 This section will be filled in the future.
 
-# Staging
-The API Gateway Stage Variable allows the API version control with Lambda function aliases.
+# Stage
+The API Gateway Stage Variable allows the API version control with Lambda function aliases. It also allows calling different Lambda functions based on the stage/branch is on. (This is what we use in the project)
 
 ## Manual Method
+### Lambda Version Control (not used)
 * **Create Lambda Function Aliases**
     1. Choose the Lambda Function
     2. From **actions**, select **Create alias**
@@ -90,6 +96,11 @@ The API Gateway Stage Variable allows the API version control with Lambda functi
     7. Copy the code in the pop-up window after click the check mark.
     8. On your CLI with AWS CLI enabled, paste and execute the given command but change the last part of `--function-name` `${stageVariables.alias}` to `test` for test stage and `prod` for prod stage. Execute once for each stage.
 
+### Branch Control
+will update
+
 ## Script Method
 This section will be filled in the future.
+
+
 

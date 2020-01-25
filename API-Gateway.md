@@ -1,9 +1,9 @@
 # link to API Gateway
-[ https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/Feature](Feature branch)
+[ Feature branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/Feature)
 
-[ https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev](dev branch)
+[ dev branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev)
 
-[ https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/prod](prod branch)
+[ prod branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/prod)
 
 API Gateway is used for creating, publishing, maintaining, monitoring, and securing REST APIs at any scale. API developers can create APIs that access AWS backend resources (DB, Lambda, etc.)
 
@@ -71,35 +71,26 @@ This section will be filled in the future.
 ## Script Method
 This section will be filled in the future.
 
-# Stage
-The API Gateway Stage Variable allows the API version control with Lambda function aliases. It also allows calling different Lambda functions based on the stage/branch is on. (This is what we use in the project)
+# Stage Variables
+The API Gateway Stage Variables allows the API Gateway routing to different Lambda functions base on client side access of gateway stage. This confronts to our development paradigm. 
+
+Stage Variables are variables that can be assigned to each stage.
 
 ## Manual Method
-### Lambda Version Control (not used)
-* **Create Lambda Function Aliases**
-    1. Choose the Lambda Function
-    2. From **actions**, select **Create alias**
-    3. create alias: **test** and points to version **$LATEST**
-    4. create alias: **prod** and points to version **1**
-* **Create Stages in API Gateway**
-    1. Go to API Gateway Console
-    2. From left side, under **YourAPIName** select **Stages**
-    3. Create `test` and `prod` stage
-    4. On the **Stage Variables** tab, **Add Stage Variable** with **Name** `alias` and **Value** `prod` or `test` for corresponding stage.
-    5. Click the check mark on the right
-* **API Integration**
-    1. From left side, Under **YourAPIName** select **Resources**
-    2. Select the HTTP method under the desire path
-    3. Choose **Integration Request** block
-    4. Select **Lambda Function** as **Integration type**
-    5. For **Lambda Region** choose the Lambda function region
-    6. Click edit on **Lambda Function** and enter `testGET:${stageVariable.alias}` as the Lambda Function
-        * `testGET` is the name of the Lambda Function, `alias` is an user-defined stage variable, it should match the one you created before.
-    7. Copy the code in the pop-up window after click the check mark.
-    8. On your CLI with AWS CLI enabled, paste and execute the given command but change the last part of `--function-name` `${stageVariables.alias}` to `test` for test stage and `prod` for prod stage. Execute once for each stage.
+Resource Method **Integration Request** Lambda Function can be set to read stage variables and then trigger the corresponding Lambda base on variable value. 
+1. Put `${stageVariables.YouStageVariableName}` in Lambda Function
+2. Click check mark on the right
+3. Copy the code text in pop-up and replace the `${stageVariables.YouStageVariableName}` part on the `--function-name` line with the Lambda function you want to be triggered by the method, and execute the codes in AWS CLI. (For multiple functions, you need to do this part multiple times for each function to grant permission to trigger the functions.)
+4. click **OK**
+5. Deploy to all necessary stages.
 
-### Branch Control
-will update
+To add a stage variable go to **Stages** on left side bar:
+1. Choose the stage you want to assign the variable to
+2. Select **Stage Variables** tag on right side window
+3. Click **Add Stage Variable**
+4. Put the same exact name in **Name** text field
+5. Put the same exact name of the Lambda function you want to trigger in **Value**
+6. Click check mark on the right
 
 ## Script Method
 This section will be filled in the future.

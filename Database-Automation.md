@@ -1,0 +1,1 @@
+The database automation is comprised of two scripts in the Automation directory of the ad440-winter2020-thursday-repo: createCluster.py and createDBinstance.py.

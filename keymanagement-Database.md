@@ -1,15 +1,18 @@
-![keymanagement diagram](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/sprint1-databasecreation-anuslorah/API/database/keymanagement_diagram.png)
+![keymanagement diagram](https://raw.githubusercontent.com/North-Seattle-College/ad440-winter2020-thursday-repo/feature-sprint1-anuslorah/API/database/keymanagement_diagram.png)
 
-Database contains 4 entities:
+Database contains 6 entities:
 
-**property**(property_id, property_name, property_type, property_address, property_city, property_state, property_zip,
-property_country) 
+**propertytype**(property_type_id, property_type)
 
-**keyholder**(keyholder_id, first_name, last_name, email, phone, user_type)
+**property**(property_id, property_name, property_type_id, property_address, property_city, property_state, property_zip, property_country)
 
-**keybundle**(keybundle_id, keybundle_status, property_id, keyholder_id, keybundle_chechout_date, keybundle_due_date)
+**keyholdertype**(keyholder_type_id, keyholder_type)
 
-**mykey**(key_id, key_type, key_status, property_id, keyholder_id, keybundle_id, key_chechout_date, key_due_date)
+**keyholder**(keyholder_id, first_name, last_name, email, phone, keyholder_type_id)
+
+**keybundlestatus**(keybundle_status_id, keybundle_status)
+
+**keybundle**(keybundle_id, keybundle_status_id, property_id, keyholder_id, keybundle_chechout_date, keybundle_due_date
 
 ***
 
@@ -17,6 +20,5 @@ property_country)
 
 ***
 
-Both **keybundle** and **mykey** have default values: 
+**keybundle** has default value: 
 * default keyholder is is keyholder_id=1 (that would be the owner in mock data) 
-* default status="checked in".

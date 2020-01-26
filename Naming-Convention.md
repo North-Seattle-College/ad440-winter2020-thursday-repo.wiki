@@ -18,9 +18,8 @@ For each developer, you should all have your own package.json to upload to your 
 
 #Data Base
 There are 2 databases (except first sprint):
-*Prod-DB
-*Dev-DB
-There would be a separate db (db-sprint1-anu) just for Anu to develop schema, please contact Matt for more info.
+*dev-cluster & dev-db
+There would be a separate db cluster (feature-sprint1-cluster-anu) and db (feature-sprint1-db-anu) just for Anu to develop schema, please contact Matt for more info.
 All feature and dev branches will run with Dev-DB
 
 #API-Gateway

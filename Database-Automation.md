@@ -1,8 +1,10 @@
+The Key Tracker app utilizes [Amazon Aurora](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html), a fully managed relational database engine that's compatible with MySQL and PostgreSQL.  Important information regarding the use of Amazon Aurora can be found [here](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html).
+
 The database automation is comprised of two scripts in the Automation directory of the ad440-winter2020-thursday-repo: createCluster.py and createDBinstance.py.
 
 Both scripts import the boto3 library (the AWS sdk for python).  
 
-The boto3 client uses the 'RDS' (relational database service) of AWS.  Important and useful documentation regarding boto3 can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds.html).
+The [boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds.html) client uses the 'RDS' (relational database service) of AWS.  Important and useful documentation regarding boto3 can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds.html).
 
 ### **createCluster.py**
 In order to create an Aurora Database with AWS, you must first create an Aurora Cluster.  This script enables that creation.  The createCluster.py script takes four command line arguments in order for it to run successfully:

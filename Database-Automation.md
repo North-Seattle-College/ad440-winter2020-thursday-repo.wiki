@@ -6,6 +6,13 @@ Both scripts import the boto3 library (the AWS sdk for python).
 
 The [boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds.html) client uses the 'RDS' (relational database service) of AWS.  Important and useful documentation regarding boto3 can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds.html).
 
+### **Prerequiste: Setting up a VPC, Security Group, and two subnets**
+In order for the scripts to run properly it is important the some prerequiste work is done, which can be found [here](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_SettingUp_Aurora.html). 
+1. Sign up for and have IAM access to the necessary AWS resources
+2. Setup (or confirm) a VPC in the region that you want to create an Aurora Database in.  Create your VPC with an IPv4 cidr address of: 10.0.0.0/16 .  You want to leave room for additional subnets.
+3. Create a security group for you database within your VPC.
+4. Create two subnets for use by your databases.  Give them IPv4 cidr address' of 10.0.0.16/28 and 10.0.0.32/28 .
+
 ### **createCluster.py**
 In order to create an Aurora Database with AWS, you must first create an Aurora Cluster.  This script enables that creation.  The createCluster.py script takes four command line arguments in order for it to run successfully:
 1. MasterUsername

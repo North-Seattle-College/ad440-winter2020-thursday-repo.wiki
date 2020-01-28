@@ -95,5 +95,6 @@ To add a stage variable go to **Stages** on left side bar:
 ## Script Method
 This section will be filled in the future.
 
-
+# Mapping Template
+Used the following template: [How to create a Request object for your Lambda event from API Gateway](https://kennbrodhagen.net/2015/12/06/how-to-create-a-request-object-for-your-lambda-event-from-api-gateway/)
 

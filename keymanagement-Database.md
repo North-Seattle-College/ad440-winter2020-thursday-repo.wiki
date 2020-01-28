@@ -1,6 +1,6 @@
 ![keymanagement diagram](https://raw.githubusercontent.com/North-Seattle-College/ad440-winter2020-thursday-repo/feature-sprint1-anuslorah/API/database/keymanagement_diagram.png)
 
-Database contains 6 entities:
+The MySQL database contains 6 entities:
 
 **propertytype**(property_type_id, property_type)
 

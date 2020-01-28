@@ -24,8 +24,7 @@ Database contains 6 entities:
 
 ***
 
-**keybundle** has default value: 
-* default keyholder is is keyholder_id=1 (that would be the owner in mock data) 
+**keybundle** has default value: default keyholder is keyholder_id=1 (the owner of the company in mock data). This sets initial keyholder to be the key manager to ease data entry.
 
 ***
 

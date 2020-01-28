@@ -20,5 +20,17 @@ Database contains 6 entities:
 
 ***
 
+**property_name**, **keybundle_chechout_date** and **keybundle_due_date** may contain null values.
+
+***
+
 **keybundle** has default value: 
 * default keyholder is is keyholder_id=1 (that would be the owner in mock data) 
+
+***
+
+To create database, connect to AWS via MySQL workbench with credentials that allow database creation (DevOps sets this up) and run the [db creation script](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint1-anuslorah/API/database/keymanagement_db_create_script.sql).
+
+***
+
+To ease the process of development you can run a [script to populate](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint1-anuslorah/API/database/keymanagement_db_mock_data.sql) the database with a small amount of mock data.

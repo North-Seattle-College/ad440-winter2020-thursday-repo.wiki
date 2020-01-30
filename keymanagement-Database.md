@@ -12,7 +12,7 @@ The MySQL database contains 6 entities:
 
 **keybundlestatus**(keybundle_status_id, keybundle_status)
 
-**keybundle**(keybundle_id, keybundle_status_id, property_id, keyholder_id, keybundle_chechout_date, keybundle_due_date
+**keybundle**(keybundle_id, keybundle_status_id, property_id, keyholder_id, keybundle_checkout_date, keybundle_due_date
 
 ***
 
@@ -20,7 +20,7 @@ The MySQL database contains 6 entities:
 
 ***
 
-**property_name**, **keybundle_chechout_date** and **keybundle_due_date** may contain null values.
+**property_name**, **keybundle_checkout_date** and **keybundle_due_date** may contain null values.
 
 ***
 
@@ -28,7 +28,7 @@ The MySQL database contains 6 entities:
 
 ***
 
-To create database, connect to AWS via MySQL workbench with credentials that allow database creation (DevOps sets this up) and run the [db creation script](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint1-anuslorah/API/database/keymanagement_db_create_script.sql).
+To create database, connect to AWS via MySQL workbench with credentials that allow database creation (DevOps sets this up) and run the [db creation script](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint1-anuslorah/API/database/keymanagement_db_create_script.sql). This creates all necessary tables.
 
 ***
 

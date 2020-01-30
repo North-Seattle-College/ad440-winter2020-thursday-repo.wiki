@@ -11,7 +11,7 @@ In:
   `"email": "xxx",`
   `"phone": 111,`
   `"keybundle_type": "xxx"`
-`}``
+`}`
 ***    
 Out:
 * 200: key holder created(ok)
@@ -32,7 +32,7 @@ In:
     `“property_state” : “WA”,`
     `“property_zip” : “98105",`
     `“property_country” : “USA”`
-`}``
+`}`
 
 ***    
 Out:

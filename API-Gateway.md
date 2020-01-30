@@ -139,3 +139,6 @@ By default API Gateway metric data is automatically sent to CloudWatch in one-mi
 * In **Log Format** choose the example format by click on the format button underneath (we use JSON)
 * Click **Save Changes**
 
+# Export API Gateway
+
+* On **API Gateway** console, **Stages/Export** select **Export as Swagger**

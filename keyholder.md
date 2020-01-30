@@ -2,8 +2,8 @@
 
 ## ## /user	
 In: 
-json with keyholder info
-{
+* json with keyholder info
+* {
   "first_name": "fg",
   "last_name": "desta",
   "email": "206@.com",

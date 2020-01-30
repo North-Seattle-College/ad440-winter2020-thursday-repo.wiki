@@ -1,8 +1,8 @@
 API-Team Wiki
-## ##  #Swagger API documentation
+##  #Swagger API documentation
 	                           
 
-## ##  #POST /user	
+##  #POST /user	
 In: 
 * json with keyholder info
 * example
@@ -19,7 +19,7 @@ Out:
 * 500: internal server error
 * 400: not found additional info required			
 
-## ##  #POST /property	
+##  #POST /property	
 In: 
 * json with property info
 * example

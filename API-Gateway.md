@@ -118,4 +118,24 @@ This section will be filled in the future.
 Used the following template: [How to create a Request object for your Lambda event from API Gateway](https://kennbrodhagen.net/2015/12/06/how-to-create-a-request-object-for-your-lambda-event-from-api-gateway/)
 for generic passing of request from API gateway to Lambda functions.
 
+# Logging
+Logging for API gateway is provided by 3 separate services: CloudWatch (execution logging and access logging), CloudTrail logs API Gateway API management operations, and AWS X-Ray which allows developer trace latency issues with APIs. CloudTrail require no setup.
+
+## Manual Method
+### API Execution Logging with CloudWatch
+By default API Gateway metric data is automatically sent to CloudWatch in one-minute interval.
+* Under API Gateway console, select **Stage** on the left panel
+* Select the stage you want to setup CloudWatch logging. Then select **Logs/Tracing**
+* Select Checkbox on **Enable CloudWatchLogs**, select level (normally **ERROR**) and make decision on 2 optional options
+* Click **Save Changes**
+
+### API Access Logging with CloudWatch
+* With CloudWatch execution logs enabled, go to **CloudWatch** console and select **Log groups** under **Logs** on left hand panel
+* Click gear icon on the right, and select **ARN** checkbox
+* In **Filter** search box, type `API-Gateway-Execution-Logs` and find the log group of the stage you want to add. It should be in the `PI-Gateway-Execution-Logs_{rest-api-id}/{stage_name}` formate. Copy the ARN displaced on the right
+* Go to **API Gateway** console, and go to **Stage\Logs/Tracing**
+* Check **Enable Access Logging**
+* Paste then ARN into **Access Log Destination ARN** text box, delete the `:*` at the very end
+* In **Log Format** choose the example format by click on the format button underneath (we use JSON)
+* Click **Save Changes**
 

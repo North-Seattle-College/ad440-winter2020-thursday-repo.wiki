@@ -3,13 +3,13 @@
 ## ## /user	
 In: 
 * json with keyholder info
-* {
-  "first_name": "fg",
-  "last_name": "desta",
-  "email": "206@.com",
-  "phone": 206123456,
-  "keybundle_type": "Manager"
-} 
+* > {
+>   "first_name": "",
+>   "last_name": "",
+>   "email": "",
+>   "phone": ,
+>   "keybundle_type": ""
+> } 
 ***    
 Out:
 * 200: key holder created(ok)

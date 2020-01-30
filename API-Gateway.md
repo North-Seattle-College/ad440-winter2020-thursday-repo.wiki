@@ -95,6 +95,25 @@ To add a stage variable go to **Stages** on left side bar:
 ## Script Method
 This section will be filled in the future.
 
+# Method Request
+Method request allows you to set up how your API is parsing the http communications that are coming from the client and pass it to the backend (Lambdas).
+
+## Manual Method
+* Go to **Method Request** under the method you want to edit.
+### for URL Query String or Headers
+* Add new query string or header under the corresponding drop down and click on the "+" sign
+* Enter the name then click the check mark on the right
+* If it is a required part of the request, click on the **Requeired** check box
+### for Request Body
+* Go to **Models** on the left panel
+* Click on **Create** button
+* Input **Model name**, **Content type**, **Model description**
+* Under the **Model schema** put in your [JSON Schema](https://json-schema.org/), if you are editing an exist model, click on the pencil icon.
+* On **Resources/Method Execution/Method Request** under the **Requst Body** dropdown click to add the model
+
+## Script Method
+This section will be filled in the future.
+
 # Mapping Template
 Used the following template: [How to create a Request object for your Lambda event from API Gateway](https://kennbrodhagen.net/2015/12/06/how-to-create-a-request-object-for-your-lambda-event-from-api-gateway/)
 for generic passing of request from API gateway to Lambda functions.

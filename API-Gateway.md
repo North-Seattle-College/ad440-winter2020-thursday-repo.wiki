@@ -97,4 +97,6 @@ This section will be filled in the future.
 
 # Mapping Template
 Used the following template: [How to create a Request object for your Lambda event from API Gateway](https://kennbrodhagen.net/2015/12/06/how-to-create-a-request-object-for-your-lambda-event-from-api-gateway/)
+for generic passing of request from API gateway to Lambda functions.
+
 

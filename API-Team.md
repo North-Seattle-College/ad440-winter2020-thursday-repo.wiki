@@ -1,4 +1,5 @@
 API-Team Wiki
+## ##  #Swagger API documentation
 	                           
 
 ## ##  #POST /user	
@@ -37,7 +38,7 @@ In:
 ***    
 Out:
 * 200: property created(ok)
-* 400: not found additional info required			
+* 400: missing required information or invalid datatype			
 
 
 

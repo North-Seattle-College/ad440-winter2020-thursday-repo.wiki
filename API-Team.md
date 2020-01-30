@@ -11,7 +11,7 @@ In:
   `"email": "xxx",`
   `"phone": 111,`
   `"keybundle_type": "xxx"`
-`}``
+
 ***    
 Out:
 * 200: key holder created(ok)
@@ -23,7 +23,7 @@ In:
 * json with property info
 * example
 
-"{"
+ `{`
     “property_id” : “1",
     “property_name” : “main st”,
     “property_type” : “1",
@@ -32,7 +32,7 @@ In:
     “property_state” : “WA”,
     “property_zip” : “98105",
     “property_country” : “USA”
-"}"
+`}``
 
 ***    
 Out:

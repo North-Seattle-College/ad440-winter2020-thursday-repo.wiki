@@ -41,4 +41,12 @@ Out:
 
 
 
+## PUT /property/{pid}/key/{keyid}
+In: 
+* params in path - :pid, :keyid
 
+***    
+Out:
+* 200: property created(ok)
+* 400: not found
+* 500: server error

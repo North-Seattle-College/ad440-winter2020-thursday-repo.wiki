@@ -47,6 +47,6 @@ In:
 
 ***    
 Out:
-* 200: property created(ok)
+* 200: key checked
 * 400: not found
 * 500: server error

@@ -9,7 +9,11 @@ Please put all of your Swagger in the same yaml file.
 There are 3 stages:
 * prod
 * dev
+
+This branch is used for the development of UI/client_app team(https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev)
+
 * Feature
+
 API team should each of their own Feature branch for each sprint. The branch should be named feature-sprint{number}-{developerName}.
 Currently, API developer should manually update the code of their lambda to aws under the lambda function of same naming convention for Sprint1 (i.e. feature-sprint1-sojung).Please do not change anything else.
 To update code for your lambda, remember to scroll up and click **Save** after you done.

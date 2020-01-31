@@ -1,5 +1,5 @@
 # link to API Gateway
-[ Feature branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/Feature)
+[ Feature branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/feature)
 
 [ dev branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev)
 

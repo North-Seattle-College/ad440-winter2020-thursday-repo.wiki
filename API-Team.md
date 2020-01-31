@@ -11,7 +11,7 @@ In:
   `"last_name": "xxx",`
   `"email": "xxx",`
   `"phone": 111,`
-  `"keybundle_type": "xxx"`
+  `"keyholder_type": "xxx"`
 `}`
 ***    
 Out:

@@ -53,3 +53,11 @@ Out:
 * 200: key checked
 * 400: not found
 * 500: server error
+
+## GET /property/{pid}/key/{keyid}
+IN:
+* params in path - :pid, :keyid
+***
+Out:
+* 200: key returned
+* 400: not found

@@ -1,9 +1,10 @@
 # link to API Gateway
-[ Feature branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/feature)
+Root URL: (https://api.2edusite.com)
+[ Feature branch](https://api.2edusite.com/feature)
 
-[ dev branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev)
+[ dev branch](https://api.2edusite.com/dev)
 
-[ prod branch](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/prod)
+[ prod branch](https://api.2edusite.com/prod)
 
 API Gateway is used for creating, publishing, maintaining, monitoring, and securing REST APIs at any scale. API developers can create APIs that access AWS backend resources (DB, Lambda, etc.)
 
@@ -142,3 +143,34 @@ By default API Gateway metric data is automatically sent to CloudWatch in one-mi
 # Export API Gateway
 
 * On **API Gateway** console, **Stages/Export** select **Export as Swagger**
+
+# Configurate SSL Certificated Custom Domain for APIs (Regional)
+This allows you to use your custom domain to invoke your APIs.
+
+## Perquisites:
+* A SSL Certified domain name (api.2edusite.com) **IMPORTANT** for regional API gateway, certificate must be in the same region as your API.
+* If Cert. is issued by 3rd party, import cert into ACM (Amazon Certificate Manager)
+
+## Manual Method
+* On API Gateway console, choose **Custom Domain Names** on the left pane
+* Choose **Create New Custom Domain name**
+* API protocol: **HTTP**
+* **Domain Name** : api.2edusite.com
+* **Security Policy**: TLS 1.2
+* **Endpoint Configuration**: **Regional**
+* Choose cert from **ACM Certificate** drop-down list
+* Add **Base Path Mappings**
+    ** In **Destination** select the APIs you want to associated with the domain
+    ** **Path** and **Stage** is left empty, so from root path goes to the stage of the same name
+* Click Save
+* Copy the **Target Domain Name**
+* Go to Route53 for the **Hosted Zone** for the domain
+* **Create Record Set** 
+    ** **Type** A
+    ** **Alias** Yes
+    ** **Alias Target** paste the **Target Domain Name** here
+    ** **Routing Policy** Simple
+* Save
+
+## Script Method
+[See the **Set Up a Regional Custom Domain Name With ACM Certificate Using AWS CLI ** section](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-regional-api-custom-domain-create.html)

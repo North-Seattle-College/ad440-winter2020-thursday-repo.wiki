@@ -48,6 +48,7 @@ Out:
 In: 
 * parameters in path - :pid, :keyid
 * JSON with info:
+
  `{`
     `“keyholder_id” : 1,`
     `“property_id” : 2,`
@@ -58,6 +59,7 @@ In:
 ***    
 Out:
 * 200: key checked, JSON with info:
+
  `{`
     `“keyholder_id” : 1,`
     `“property_id” : 2,`

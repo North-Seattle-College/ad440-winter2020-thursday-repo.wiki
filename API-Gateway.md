@@ -1,5 +1,6 @@
 # link to API Gateway
 Root URL: (https://api.2edusite.com)
+
 [ Feature branch](https://api.2edusite.com/feature)
 
 [ dev branch](https://api.2edusite.com/dev)
@@ -160,16 +161,16 @@ This allows you to use your custom domain to invoke your APIs.
 * **Endpoint Configuration**: **Regional**
 * Choose cert from **ACM Certificate** drop-down list
 * Add **Base Path Mappings**
-    ** In **Destination** select the APIs you want to associated with the domain
-    ** **Path** and **Stage** is left empty, so from root path goes to the stage of the same name
+    * In **Destination** select the APIs you want to associated with the domain
+    * **Path** and **Stage** is left empty, so from root path goes to the stage of the same name
 * Click Save
 * Copy the **Target Domain Name**
 * Go to Route53 for the **Hosted Zone** for the domain
 * **Create Record Set** 
-    ** **Type** A
-    ** **Alias** Yes
-    ** **Alias Target** paste the **Target Domain Name** here
-    ** **Routing Policy** Simple
+    * **Type** A
+    * **Alias** Yes
+    * **Alias Target** paste the **Target Domain Name** here
+    * **Routing Policy** Simple
 * Save
 
 ## Script Method

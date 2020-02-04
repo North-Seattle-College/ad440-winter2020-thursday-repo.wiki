@@ -3,7 +3,7 @@ API-Team Wiki
 `https://app.swaggerhub.com/apis/ChoiSojung/keymanagement-api/1.0.0`                         
 
 ##  #Key Management Database
-`https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/keymanagement-Database`
+`https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/Key-Management-App-Database`
 ##  #POST /user	
 In: 
 * json with keyholder info

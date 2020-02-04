@@ -9,16 +9,16 @@ Please put all of your Swagger in the same yaml file.
 There are 3 stages:
 * prod
 * dev
-
 This branch is used for the development of UI/client_app team(https://api.2edusite.com/dev)
 
-* Feature
+* feature
 
 API team should each of their own Feature branch for each sprint. The branch should be named feature-sprint{number}-{developerName}.
 Currently, API developer should manually update the code of their lambda to aws under the lambda function of same naming convention for Sprint1 (i.e. feature-sprint1-sojung).Please do not change anything else.
 To update code for your lambda, remember to scroll up and click **Save** after you done.
 To test the your API, you should use the Feature stage (https://api.2edusite.com/feature) with your API path.
 For each developer, you should all have your own package.json to upload to your Lambda if needed. (For now, at least)
+
 
 #Data Base
 There are 2 databases (except first sprint):

@@ -164,7 +164,7 @@ This allows you to use your custom domain to invoke your APIs.
     * In **Destination** select the APIs you want to associated with the domain
     * **Path** and **Stage** is left empty, so from root path goes to the stage of the same name
 * Click Save
-* Copy the **Target Domain Name**
+* Copy the **Target Domain Name**, this is the TDN automatically created in CloudFront by AWS, if it is Edge Enhanced.
 * Go to Route53 for the **Hosted Zone** for the domain
 * **Create Record Set** 
     * **Type** A

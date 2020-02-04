@@ -1,6 +1,6 @@
 API-Team Wiki
 ##  #Swagger API documentation
-`https://app.swaggerhub.com/apis/ChoiSojung/keymanagement-api/1.0.0`                         
+`https://app.swaggerhub.com/apis/towa-hi/keyzapp_api_2/1.0.0`                         
 
 ##  #Key Management Database
 `https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/Key-Management-App-Database`

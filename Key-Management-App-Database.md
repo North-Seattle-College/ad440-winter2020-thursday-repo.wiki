@@ -1,4 +1,4 @@
-![keymanagement diagram](https://raw.githubusercontent.com/North-Seattle-College/ad440-winter2020-thursday-repo/feature-sprint1-anuslorah/API/database/keymanagement_diagram.png)
+![keymanagement diagram](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/development/API/database/keymanagement_diagram.png)
 
 The MySQL database contains 6 entities:
 
@@ -18,6 +18,7 @@ The MySQL database contains 6 entities:
 
 **keybundle** references property_id, on deleting property_id the deletion will not cascade down to lessen the chance of user error and possible disastrous data loss.
 
+**keybundle_id** is the only attribute that is not automatically generated.
 ***
 
 **property_name**, **keybundle_checkout_date** and **keybundle_due_date** may contain null values.

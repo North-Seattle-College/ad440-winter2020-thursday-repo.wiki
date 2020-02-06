@@ -44,9 +44,9 @@ Out:
 
 
 
-## PUT /property/{pid}/key/{keyid}
+## PUT /keybundle/{keybundle_id}
 In: 
-* parameters in path - :pid, :keyid
+* parameter in path - :keybundle_id
 * JSON with info:
 
  `{`
@@ -58,7 +58,7 @@ In:
 
 ***    
 Out:
-* 200: key checked, JSON with info:
+* 201: key checked, JSON with info:
 
  `{`
     `“keyholder_id” : 1,`
@@ -68,6 +68,7 @@ Out:
     `“keybundle_checkout_date”  : "01/01/01",`
     `“keybundle_due_date” : “01/14/01”`
 `}`
+* 400: bad input
 * 404: not found
 * 500: server error
 

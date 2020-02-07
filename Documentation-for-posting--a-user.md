@@ -3,7 +3,7 @@
 ## In:
 **json with keyholder info**
 example
-      > { 
+>        { 
 >          "first_name": "xxx", 
 >          "last_name": "xxx", 
 >          "email": "xxx", 
@@ -14,7 +14,8 @@ example
 ## Out:
 
 200: key holder created(ok)
-
+     for the right json object
 500: internal server error
-
-400: not found additional info required
+     for wrong data types in json
+400: not found (additional info required)
+     for missing parameters in the json object

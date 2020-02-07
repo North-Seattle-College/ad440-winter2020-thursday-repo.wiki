@@ -27,7 +27,6 @@ In:
 * example
 
  `{`
-    `“property_id” : “1",`
     `“property_name” : “main st”,`
     `“property_type” : “1",`
     `“property_address” : “999 Main ST”,`

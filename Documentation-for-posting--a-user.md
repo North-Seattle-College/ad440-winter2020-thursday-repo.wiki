@@ -14,8 +14,13 @@ example
 ## Out:
 
 200: key holder created(ok)
+
      for the right json object
+
 500: internal server error
+
      for wrong data types in json
+
 400: not found (additional info required)
+
      for missing parameters in the json object

@@ -29,8 +29,8 @@ The MySQL database contains 6 entities:
 
 ***
 
-To create database, connect to AWS via MySQL workbench with credentials that allow database creation (DevOps sets this up) and run the [db creation script](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint1-anuslorah/API/database/keymanagement_db_create_script.sql). This creates all necessary tables.
+To create database, connect to AWS via MySQL workbench with credentials that allow database creation (DevOps sets this up) and run the [db creation script](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/development/API/database/keymanagement_db_create_script.sql). This creates all necessary tables.
 
 ***
 
-To ease the process of development you can run a [script to populate](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint1-anuslorah/API/database/keymanagement_db_mock_data.sql) the database with a small amount of mock data.
+To ease the process of development you can run a [script to populate](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/development/API/database/keymanagement_db_mock_data.sql) the database with a small amount of mock data.

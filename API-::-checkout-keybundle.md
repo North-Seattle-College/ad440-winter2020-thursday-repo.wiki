@@ -17,11 +17,11 @@ In order to checkout a keybundle for a particular property, we are able to reach
 
 [example]:
 
->`{
+>{
 >    “keyholder_id” : 1,
 >    “property_id” : 2,
 >    “keybundle_id” : 3,
->}`
+>}
 
 
 ***    
@@ -36,11 +36,11 @@ JSON data being updated with request
 
 [example]:
 
->`{`
+>{
 >    `“keyholder_id” : 1,`
 >    `“property_id” : 2,`
 >    `“keybundle_id” : 3,`
 >    `“keybundle_status_id” : “out”,`
 >    `“keybundle_checkout_date”  : "01/01/01",`
 >    `“keybundle_due_date” : “01/14/01”`
->`}`
+>}

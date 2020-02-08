@@ -17,11 +17,12 @@ In order to checkout a keybundle for a particular property, we are able to reach
 
 [example]:
 
->{
->    “keyholder_id” : 1,
->    “property_id” : 2,
->    “keybundle_id” : 3,
->}
+>        `{ 
+>          "keyholder_id": 1, 
+>          "property_id": 2, 
+>          "keybundle_id": 3, 
+>        }`
+
 
 
 ***    

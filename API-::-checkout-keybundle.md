@@ -11,7 +11,8 @@ In order to checkout a keybundle for a particular property, we are able to reach
 ## Path
 ### PUT /keybundle/{keybundle_id}
 During development we can reach this at:
-- [Dev endpoint for example [:keybundle1]:](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle/1)
+- [Dev endpoint for example `{:keybundle1}`](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle/1)
+
 
 During sprint2 our function lives at:
 - [AWS Lambda](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions/feature-sprint2-deya?tab=configuration)
@@ -19,7 +20,7 @@ During sprint2 our function lives at:
 ***
 ## Data
 ### Ingests
-#### Parameters: 
+#### Required Parameters: 
 * in path - :keybundle_id
 * in body - JSON with the values for `keyholder_id`, `property_id`, and `keybundle_id` to be updated
 
@@ -41,7 +42,7 @@ During sprint2 our function lives at:
 * 404: not found
 * 500: server error
 
-JSON data being updated with request
+JSON data being updated with request in body
 
 [example]:
 

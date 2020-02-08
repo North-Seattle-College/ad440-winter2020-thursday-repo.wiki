@@ -3,10 +3,17 @@
 ## Overview
 In order to checkout a keybundle for a particular property, we are able to reach this endpoint with a PUT request to our RESTful API structure.
 
+### OpenAPI documentation
+[Swagger](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
+
 ***
 
 ## Path
 ### PUT /keybundle/{keybundle_id}
+During development we can reach this at:
+[Dev endpoint for example [:keybundle1]:](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle/1)
+During sprint2 our function lives at:
+[AWS Lambda](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions/feature-sprint2-deya?tab=configuration)
 
 ***
 

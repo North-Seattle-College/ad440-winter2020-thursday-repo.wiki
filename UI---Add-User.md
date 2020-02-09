@@ -11,6 +11,8 @@ User table
 components/AddUser.js
 
 # **JSON**
+*  https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/API-POST-user
+
 *     { 
 *       "first_name": "xxx", 
 *       "last_name": "xxx", 

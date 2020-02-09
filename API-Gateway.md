@@ -174,4 +174,14 @@ This allows you to use your custom domain to invoke your APIs.
 * Save
 
 ## Script Method
-[See the **Set Up a Regional Custom Domain Name With ACM Certificate Using AWS CLI ** section](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-regional-api-custom-domain-create.html)
+
+### create custom domain (in api gateway)
+`aws apigateway create-domain-name --domain-name 'api.2edusite.com' --endpoint-configuration types=REGIONAL --regional-certificate-arn '{Cert_Arn_In_ACM}'`
+
+### add base path
+`aws apigateway create-base-path-mapping --domain-name 'api.2edusite.com' --base-path '' --rest-api-id {Your_API_Gateway_ID} --stage ''`
+
+### add record in R53
+`aws route53 change-resource-record-sets --hosted-zone-id ｛Your_Hosted_Zone_ID｝--change-batch {file://path/to/your/setup-dns-record.json}`
+
+(see Route53 Export section for how to export your current zone file)

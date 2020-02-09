@@ -23,3 +23,14 @@ You can either use CNAME or A record to achieve this:
 * **Value** input the target URL here
 * **Routing Policy** Simple [To see the full list of Routing Policies here](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html)
 * Click **Save**
+
+# Export Hosted Zone Records
+To export hosted zone records for backup, use the following command:
+
+`aws route53 list-resource-record-sets --hosted-zone-id {yourHostedZoneID} --output json`
+
+This will give your a copy of your hosted zone records in specified output format.
+
+**Warning: DO NOT UPLOAD THIS RECORD TO GITHUB!!!!**
+
+It is a good hobbit to export a copy before you do any modification to the hosted zone records. (PLEASE, we already have cases of someone went in and break some working record!)

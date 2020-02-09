@@ -24,5 +24,7 @@ Output Return Codes:
 **Related Issues**
 Issue Number    Description
 -------------------------------------------------------------------------------------
+02              Create Add a User page
+15              Test Add a User page
 82              Add User connected to API
 92              Create UI Flows

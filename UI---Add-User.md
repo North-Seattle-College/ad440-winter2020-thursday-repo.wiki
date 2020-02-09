@@ -16,9 +16,9 @@
    }
 
 Output Return Codes:
-   200: key holder created(ok)
-   500: internal server error
-   400: not found (additional info required) 
+   200: key holder created (Successful)
+   500: internal server error - for incorrect data types in JSON
+   400: not found (additional info required)  - for missing parameters in the JSON
 
 
 **Related Issues**

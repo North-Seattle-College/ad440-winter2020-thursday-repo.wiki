@@ -1,37 +1,36 @@
-**Objective**
-**Objective**
+# **Objective**
   Add a new user to the key control user database.    
 
-**Input**
+# **Input**
 Keyholder Type table
 
-**Output**
+# **Output**
 User table
 
-**File**
+# **File**
 components/AddUser.js
 
-**JSON**
-   { 
-     "first_name": "xxx", 
-     "last_name": "xxx", 
-     "email": "xxx", 
-     "phone": 111, 
-     "keyholder_type": "xxx" 
-   }
+# **JSON**
+*     { 
+*       "first_name": "xxx", 
+*       "last_name": "xxx", 
+*       "email": "xxx", 
+*       "phone": 111, 
+*       "keyholder_type": "xxx" 
+*     }
 
-Output Return Codes:
-   200: key holder created (Successful)
-   500: internal server error - for incorrect data types in JSON
-   400: not found (additional info required)  - for missing parameters in the JSON
+# **Output Return Codes:**
+*    200: key holder created (Successful)
+*    500: internal server error - for incorrect data types in JSON
+*    400: not found (additional info required)  - for missing parameters in the JSON
 
 
-**Related Issues**
+# **Related Issues**
 Issue Number    Description
 -------------------------------------------------------------------------------------
-02              Create Add a User page
-15              Test Add a User page
-32              Test API Add USER
-69              T2: POST User connected to the DB
-82              Add User connected to API
-92              Create UI Flows
+* 02              Create Add a User page
+* 15              Test Add a User page
+* 32              Test API Add USER
+* 69              T2: POST User connected to the DB
+* 82              Add User connected to API
+* 92              Create UI Flows

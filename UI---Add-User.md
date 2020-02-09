@@ -26,5 +26,7 @@ Issue Number    Description
 -------------------------------------------------------------------------------------
 02              Create Add a User page
 15              Test Add a User page
+32              Test Add USER API
+69              T2: POST User connected to the DB
 82              Add User connected to API
 92              Create UI Flows

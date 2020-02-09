@@ -1,10 +1,15 @@
 **Objective**
-  Add a new user to the key control database.  
-
+**Objective**
+  Add a new user to the key control user database.    
 
 **Input**
+Keyholder Type table
 
 **Output**
+User table
+
+**File**
+components/AddUser.js
 
 **JSON**
    { 
@@ -26,7 +31,7 @@ Issue Number    Description
 -------------------------------------------------------------------------------------
 02              Create Add a User page
 15              Test Add a User page
-32              Test Add USER API
+32              Test API Add USER
 69              T2: POST User connected to the DB
 82              Add User connected to API
 92              Create UI Flows

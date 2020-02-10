@@ -1,7 +1,7 @@
 # link to API Gateway
 Root URL: (https://api.2edusite.com)
 
-[ Feature branch](https://api.2edusite.com/feature)
+Feature branch https://api.2edusite.com/feature-sprint{Sprint_Number}
 
 [ dev branch](https://api.2edusite.com/dev)
 

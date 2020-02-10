@@ -33,4 +33,4 @@ This will give your a copy of your hosted zone records in specified output forma
 
 **Warning: DO NOT UPLOAD THIS RECORD TO GITHUB!!!!**
 
-It is a good hobbit to export a copy before you do any modification to the hosted zone records. (PLEASE, we already have cases of someone went in and break some working record!)
+It is a good habit to export a copy before you do any modification to the hosted zone records. (PLEASE, we already have cases of someone went in and break some working record!)

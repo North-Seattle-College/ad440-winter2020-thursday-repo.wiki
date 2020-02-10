@@ -52,3 +52,16 @@ Next you will need to setup a cloud front distribution.
 Resources: [Using CloudFront to serve HTTPS requests](https://aws.amazon.com/premiumsupport/knowledge-center/cloudfront-https-requests-s3/)
 
 ## Configuring Route53
+Lastly, we will configure Route53 to route traffic from our custom domain to the content of our CloudFront distribution.
+
+- In the AWS management console, navigate to Route53.
+- Click on Hosted Zones.
+- Click on the Hosted Zone we want to configure.  We should have just one for this project: 2edusite.com.
+- Create Record Set
+- For name, you will simply add www in front of the given 2edusite.com
+- In the Alias Box, and Value field, input the endpoint url for the cloud distribution we just created in the previous step.  
+- Click on create.  
+
+Resources: [Routing traffic to a CloudFront Distribution](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-to-cloudfront-distribution.html)
+
+It can take some time, from seconds to minutes to hours, for each of these steps to propagate before you can move on to the next step.  Once you've completed all of the steps and all of the changes are up to date and propagated, you should be able to navigate to www.2edusite.com from any browser and see the SSL Certificate lock in the browser navigation bar.  You should be able to click on that lock to view info on the SSL Certificate.  

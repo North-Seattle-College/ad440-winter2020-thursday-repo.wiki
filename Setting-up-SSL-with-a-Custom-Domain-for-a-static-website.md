@@ -25,7 +25,16 @@ Upload your website content into the s3 bucket.
 Resources: [Hosting a Static Website with s3](https://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html)
 
 ## Request your SSL Certificate
+If you are using AWS Certificate Manager to issue your SSL certificates for a website, then **you need to setup your certificate in us-east-2**
+For the purposes of this project, this is precisely what we are doing.  Again, **you must request your certificate in us-east-2**, otherwise you will not be able to access your custom domain name website with SSL!
 
+In your AWS console, switch your location to us-east-2.  
+Enter into AWS Certificate Manager.  
+Request a certificate
+Type in the name of the domain that you would like registered.  In our case, www.2edusite.com
+You will then choose DNS Validation
+Add appropriate tags, and then confirm and request the certificate.
+It can take several hours for the certificate to be issued and propogated.  
 
 ## Set up Cloud Front
 

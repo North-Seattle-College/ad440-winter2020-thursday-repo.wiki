@@ -10,9 +10,9 @@ In:
 
 Posting to property requires 7 field values with specific data types. 
 
-* property_name :VARCHAR(100)
+* property_name : VARCHAR(100)
 * property_type_id : INT(11)
-* property_address :VARCHAR(250)
+* property_address : VARCHAR(250)
 * property_city : VARCHAR(100)
 * property_state : VARCHAR(50)
 * property_zip : CHAR(5)

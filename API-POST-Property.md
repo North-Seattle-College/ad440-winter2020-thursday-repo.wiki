@@ -10,7 +10,7 @@ In:
 
  `{`
     `“property_name” : “main st”,`
-    `“property_type” : “1",`
+    `“property_type” : 1,`
     `“property_address” : “999 Main ST”,`
     `“property_city”  : “Seattle”,`
     `“property_state” : “WA”,`

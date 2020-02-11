@@ -38,3 +38,5 @@ exports.handler = async (event, context) => {
   await mysql.end();
   return results;
 }
+
+[GET /property](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint2-anu/API/property/getAllProperties.js)

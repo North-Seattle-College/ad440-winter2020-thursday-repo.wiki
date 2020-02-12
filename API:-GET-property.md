@@ -21,7 +21,7 @@ RDS_DATABASE,
 RDS_USERNAME,
 RDS_PASSWORD.
 
-Add the code for index.js. Reference module for connecting to database, reference environment variables and add query in an export handler. In current case the API Gateway handles response codes (handed to DevOps team as swagger.yaml) and CORS headers keeping the API slim and minimal.
+Add the code for index.js. Reference module for connecting to database, reference environment variables and add query in an export handler. In current case the API Gateway handles response codes (handed to DevOps team as [swagger.yaml](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)) and CORS headers keeping the API slim and minimal.
 
 const mysql = require('serverless-mysql')({
   config: {

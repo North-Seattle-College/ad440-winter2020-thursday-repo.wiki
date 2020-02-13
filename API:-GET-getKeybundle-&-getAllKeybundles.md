@@ -2,7 +2,12 @@
 https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4
 
 ### In:
+
+for all keybundles:
+
 GET https://url... .../dev/keybundle
+
+for a specific keybundle id:
 
 GET https://url... .../dev/keybundle/{keyid}
 

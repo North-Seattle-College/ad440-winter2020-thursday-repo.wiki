@@ -3,6 +3,7 @@ https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4
 
 ### In:
 GET https://url... .../dev/keybundle
+
 GET https://url... .../dev/keybundle/{keyid}
 
 ### Out:

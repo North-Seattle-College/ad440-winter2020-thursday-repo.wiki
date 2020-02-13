@@ -32,7 +32,14 @@ Posting to property requires 7 field values with specific data types.
 
 ***    
 Out:
-* 200: property created(ok)
+* 201: property created(ok)
 * 400: missing required information or invalid datatype	
-* 500: Internal Server Error		
+* 500: Internal Server Error	
+****
+##Test Request using Postman
+* In a new tab, Select POST and copy and paste https://api.2edusite.com/feature-sprint2/property into the url bar.
+* Click Body then click RAW, in the orange text to the right, select JSON.
+* Write the test code in the text box. 
+* Click Send!
+* You able to see if it successfully posted by revisiting the link. 
 

@@ -6,4 +6,11 @@ The custom domain name of api.2edusite.com for this API will allow the user to c
 1. Sign-up for and have access to necessary resources, i.e. API Gateway
 1. API domain name api.2edusite.com
 1. ARN for the regional certificate 
+1. Region for deployment, i.e. us-west-2
 ## configure_custom_api_domain.py
+This is a stand-alone script. Running this script will create a custom domain name for the API and set-up the base path. There are no arguments used with this script. To run this script enter ./configure_custom_api_domain.py from the Automation directory of the main repository. Upon successful completion of the script, the response will output to the console detailed information in Python dictionary(dict) format.
+
+Running this script a second time will produce the following errors unless the custom domain name is deleted first:
+An error occurred (BadRequestException) when calling the CreateDomainName operation: The domain name you provided already exists.
+An error occurred (ConflictException) when calling the CreateBasePathMapping operation: Only one base path mapping is allowed if the base path is empty.
+

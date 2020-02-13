@@ -36,7 +36,7 @@ Out:
 * 400: missing required information or invalid datatype	
 * 500: Internal Server Error	
 ****
-##Test Request using Postman
+## Test Request using Postman
 * In a new tab, Select POST and copy and paste https://api.2edusite.com/feature-sprint2/property into the url bar.
 * Click Body then click RAW, in the orange text to the right, select JSON.
 * Write the test code in the text box. 

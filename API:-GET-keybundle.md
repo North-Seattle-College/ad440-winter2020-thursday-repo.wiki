@@ -1,3 +1,6 @@
+### Swagger API documentation
+https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4
+
 ### In:
 GET https://url... .../dev/keybundle/{keyid}
 

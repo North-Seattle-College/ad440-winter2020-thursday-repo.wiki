@@ -5,11 +5,11 @@ https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4
 
 for all keybundles:
 
-GET https://url... .../dev/keybundle
+GET https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle
 
 for a specific keybundle id:
 
-GET https://url... .../dev/keybundle/{keyid}
+GET https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle/{keyid}
 
 ### Out:
 200: keybundle retreived

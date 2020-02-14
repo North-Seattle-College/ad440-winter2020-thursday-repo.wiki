@@ -1,5 +1,8 @@
 API is handled via node app.
 
+Endpoint:
+https://api.2edusite.com/feature-sprint2/property
+
 Create node app on command line:
 npm init
 

@@ -39,4 +39,4 @@ Expected result is array of property objects:
 `property_country "USA"`
 `}`
 
-[GET /property index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint2-anu/API/property/getAllProperties.js)
+[GET /property index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/development/API/property/GET/GetAllProperties/index.js)

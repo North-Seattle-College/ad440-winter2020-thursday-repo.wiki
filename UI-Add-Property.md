@@ -2,7 +2,7 @@ Add Property feature is a UI component. Add Property Form requires seven Input v
 
 * Property Name: "string"
 
-* Property Type ID: INT
+* Property Type ID: INT (Property Type ID is auto-incremented)
 
 * Property Address: "string"
 

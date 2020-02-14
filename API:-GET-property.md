@@ -15,22 +15,25 @@ npm install serverless-mysql
 Next package all files together into a zip file. Log into AWS and go to lamda functions. Create lamda (or ask DevOps team to create one for you). Function code area has a drop down that allows to edit code inline or upload a .zip file. Don't forget to save, there is no upload button, just hit save.
 
 Next add environment variables. From your DevOps you need:
-RDS_HOSTNAME,
-RDS_PORT,
-RDS_DATABASE,
-RDS_USERNAME,
-RDS_PASSWORD.
+`RDS_HOSTNAME,`
+`RDS_PORT,`
+`RDS_DATABASE,`
+`RDS_USERNAME,`
+`RDS_PASSWORD.`
 
 Add the code for index.js. Reference module for connecting to database, reference environment variables and add query in an export handler. In current case the API Gateway handles response codes (handed to DevOps team as [swagger.yaml](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)) and CORS headers keeping the API slim and minimal.
 
 Expected result is array of property objects:
-property_id	 1
-property_name	 "first property"
-property_type_id 5
-property_address "123 First Ave"
-property_city	 "Seattle"
-property_state	 "Washington"
-property_zip	 "98100"
-property_country "USA"
+
+`{`
+`property_id: 1,`
+`property_name: "first property",`
+`property_type_id: 5,`
+`property_address: "123 First Ave",`
+`property_city: "Seattle",`
+`property_state: "Washington",`
+`property_zip: "98100", `
+`property_country "USA"`
+`}`
 
 [GET /property index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint2-anu/API/property/getAllProperties.js)

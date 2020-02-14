@@ -3,6 +3,8 @@
 ## Overview
 In order to checkout a keybundle for a particular property, we are able to reach this endpoint with a PUT request to our RESTful API structure.
 
+To use, this requires knowledge of database and/or 
+
 ### OpenAPI documentation
 [Swagger](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
 
@@ -53,6 +55,8 @@ JSON data being updated with request in body
 >          "property_id": 2, 
 >          "keybundle_id": 3,
 >          "keybundle_status_id": 1,
->          "keybundle_checkout_date": "01/01/2014",
->          "keybundle_due_date": "01/14/2014"
+>          "keybundle_checkout_date": "2020-02-01 23:40:01",
+>          "keybundle_due_date": "2020-02-13 23:40:01"
 >        }
+
+The dates are in SQL Datetime format.

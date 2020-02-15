@@ -31,16 +31,26 @@ SELECT * FROM property JOIN propertytype ON property.property_type_id=propertyty
 
 Expected result is array of property objects:
 
-> {
-> "property_id": 3,
-> "property_name": "third property",
-> "property_type_id": 1,
-> "property_address": "2 Third Ave",
-> "property_city": "Auburn",
-> "property_state": "Washington",
-> "property_zip": "98110",
-> "property_country": "USA",
-> "property_type": "Residential-SFH"
-> }
+ {
+
+ "property_id": 3,
+
+ "property_name": "third property",
+
+ "property_type_id": 1,
+
+ "property_address": "2 Third Ave",
+
+ "property_city": "Auburn",
+
+ "property_state": "Washington",
+
+ "property_zip": "98110",
+
+ "property_country": "USA",
+
+ "property_type": "Residential-SFH"
+
+ }
 
 [GET /property index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/development/API/property/GET/GetAllProperties/index.js)

@@ -25,13 +25,13 @@ During sprint2 our function lives at:
 ### Ingests
 #### Required Parameters: 
 * in path - :keybundle_id
-* in body - JSON with the values for `keyholder_id`, `property_id`, and `keybundle_id` to be updated
+* in body - JSON with the values for `keyholder_id`, `keybundle_status_id`, and `keybundle_id` to be updated
 
 [example]:
 
 >        { 
 >          "keyholder_id": 1, 
->          "property_id": 2, 
+>          "keybundle_status_id": 2, 
 >          "keybundle_id": 3, 
 >        }
 
@@ -40,7 +40,7 @@ During sprint2 our function lives at:
 ***    
 ### Output
 #### Status codes:
-* 201: key checked in/out
+* 200: key checked in/out
 * 400: bad input
 * 404: not found
 * 500: server error
@@ -52,7 +52,6 @@ JSON data being updated with request in body
 
 >        { 
 >          "keyholder_id": 1, 
->          "property_id": 2, 
 >          "keybundle_id": 3,
 >          "keybundle_status_id": 1,
 >          "keybundle_checkout_date": "2020-02-01 23:40:01",

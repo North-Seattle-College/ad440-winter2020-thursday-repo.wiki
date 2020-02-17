@@ -1,0 +1,10 @@
+#Update the API endpoint configuration to the proper endpoint at Deployment
+### The issue
+Our application has three different unique deployment environments: Production, Development, and Feature (sometimes referred to as staging).  The application will require several calls made to our backend Lambda functions.  However, There are different sets of functions with different API endpoint URLs dependent upon which deployment version of the app is in in use.  Manually switching these endpoints each time we want to deploy the code to the appropriate environment will be time consuming and inevitably lead to error and improperly configured endpoints.  This task is designed to correct for this and make configuring the API endpoint automated and dependent upon which branch we are making changes too.  
+## Environment Variables in React
+When working with React, environment variables are variables that are available through a global process.env Object. You can use these global variables anywhere throughout your react project by typing in process.env.REACT_APP_NAME_OF_VARIABLE.  This is extremely useful for we can create a variable that will be the base point reference for all of our api calls, and we can set that variable when we deploy our application.  So if we are deploying to development then we can set the endpoint to the appropriate variable and likewise for any other environment we are deploying too.  
+
+We create a simple db.js file that will hold our environment variable and export it to anywhere in the code it is needed.  So if our base url endpoint is "https://api.2edusite.com/dev/" Then when you import the db object, all you need to do is add db + "property" to make a call the the property api.  The right hand side of the equation will be the same regardless of the environment we deploy too.  The left hand side will change.
+
+The idea behind this is that instead of having to go in and rewrite all the code each time a call is made to the api, you simply have one source of truth throughout the entire app as to what that endpoint is.  All api calls will be made to the same endpoint.  
+## Setting the Environment variables in Travis CI

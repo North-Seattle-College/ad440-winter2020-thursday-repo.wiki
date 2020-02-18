@@ -22,13 +22,13 @@ e.g. If Deya is working on delete property on sprint 4, her repo should be named
 Anything that does **NOT** follow the convention, will **NOT** be updated, till you fix it.
 
 
-#Data Base
+# Data Base
 There are 2 databases (except first sprint):
-*dev-cluster & dev-db
+* dev-cluster & dev-db
 There would be a separate db cluster (feature-sprint1-cluster-anu) and db (feature-sprint1-db-anu) just for Anu to develop schema, please contact Matt for more info.
 All feature and dev branches will run with Dev-DB
 
-#API-Gateway
+# API-Gateway
 There is only 1 API Gateway:
 * prod-api-gateway
 This is the only gateway we will need. Currently is all setup manually for all the APIs that are in development as Sprint 1. If you have questions, please contact Yun.

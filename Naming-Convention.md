@@ -7,17 +7,19 @@ Please put all of your Swagger in the same yaml file.
 
 #Stages (Branches)
 There are 3 stages:
-* prod
-* dev
-This branch is used for the development of UI/client_app team(https://api.2edusite.com/dev)
+## prod
+## dev
+(This branch is used for the development of UI/client_app team(https://api.2edusite.com/dev))
 
-* feature
+## feature
 
-API team should each of their own Feature branch for each sprint. The branch should be named feature-sprint{number}-{developerName}.
-Currently, API developer should manually update the code of their lambda to aws under the lambda function of same naming convention for Sprint1 (i.e. feature-sprint1-sojung).Please do not change anything else.
-To update code for your lambda, remember to scroll up and click **Save** after you done.
-To test the your API, you should use the Feature stage (https://api.2edusite.com/feature) with your API path.
-For each developer, you should all have your own package.json to upload to your Lambda if needed. (For now, at least)
+API team should each of their own Feature branch for each sprint. The branch should be named `feature-sprint{number}-{developerName}-{resourceName}-{method}` all lower case. {resourceName} is identified by the resource name your method is currently under, except for keybundle, since there is 2 of them, the `property/{property_id}/keybundle `should be identified as` property_id-keybundle`.
+
+e.g. If Deya is working on delete property on sprint 4, her repo should be named as `feature-sprint4-deya-property_id-delete`
+
+**It is very important that you are following the naming convention**
+
+Anything that does **NOT** follow the convention, will **NOT** be updated, till you fix it.
 
 
 #Data Base

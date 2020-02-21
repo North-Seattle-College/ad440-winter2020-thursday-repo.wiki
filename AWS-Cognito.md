@@ -28,29 +28,29 @@ This adds a client to use the user pool.
 * Choose **Return to pool details**
 * **Configure the app**
 
-    a. In **App client setting**, select **Cognito User Pool** as the **Enabled Identity Providers**
+    1. In **App client setting**, select **Cognito User Pool** as the **Enabled Identity Providers**
 
-    b. Give a callback URL for Cognito authorization server to call after users are authenticated. For a web app, the URL should be SSL secured.
+    2. Give a callback URL for Cognito authorization server to call after users are authenticated. For a web app, the URL should be SSL secured.
 
-    c. Select **Authorization code grant** to return an authorization code in exchange of tokens. For mobile, it is recommended to couple this with Proof Key for Code Exchange ([PKCE](https://tools.ietf.org/html/rfc7636)).
+    3. Select **Authorization code grant** to return an authorization code in exchange of tokens. For mobile, it is recommended to couple this with Proof Key for Code Exchange ([PKCE](https://tools.ietf.org/html/rfc7636)).
 
        Under **Allowed OAuth Flow** select **Implicit grant** to have user pool JSON web tokens(JWT) return to client from Cognito.
 
        Both **Authorization code grant** and **Implicit grant** can be enabled at the same time, and use as needed. Select the check boxes for all of the **Allowed OAuth scopes**.
 
-    d. **Save changes**
+    4. **Save changes**
 
 * **Configure a user pool domain**
 
-    a. On the **Domain name** page, type a domain prefix that's available
+    1. On the **Domain name** page, type a domain prefix that's available
 
-    b. Note the complete domain address
+    2. Note the complete domain address
 
-    c. **Save changes**
+    3. **Save changes**
 
 Sign-in page can be viewed with following URL,`response_type=code` for the authorization code grant.
 
-`https://your_domain/login?response_type=code&client_id=your_app_client_id&redirect_uri=your_callback_url`
+`https://keyzapp.auth.us-west-2.amazoncognito.com/login?response_type=code&client_id=your_app_client_id&redirect_uri=your_callback_url`
 
 `response_type=token`, on the other hand, is for the implicit code grant. The user pool tokens are returned to web browser's address bar.
 

@@ -50,7 +50,7 @@ This adds a client to use the user pool.
 
 Sign-in page can be viewed with following URL,`response_type=code` for the authorization code grant.
 
-`https://keyzapp.auth.us-west-2.amazoncognito.com/login?response_type=code&client_id=your_app_client_id&redirect_uri=your_callback_url`
+`https://keyzapp.auth.us-west-2.amazoncognito.com/login?response_type=code&client_id=2ctco44jlam5f8f06aegi1gnmt&redirect_uri=www.2edusite.com`
 
 `response_type=token`, on the other hand, is for the implicit code grant. The user pool tokens are returned to web browser's address bar.
 

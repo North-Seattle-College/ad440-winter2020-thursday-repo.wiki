@@ -13,7 +13,7 @@ There are 3 stages:
 
 ## feature
 
-API team should each of their own Feature branch for each sprint. The branch should be named `feature-sprint{number}-{developerName}-{resourceName}-{method}` all lower case. {resourceName} is identified by the resource name your method is currently under, except for keybundle, since there is 2 of them, the `property/{property_id}/keybundle `should be identified as` property_id-keybundle`.
+API team should each of their own Feature branch for each sprint. The branch should be named `feature-sprint{number}-api-{resourceName}-{method}` all lower case. {resourceName} is identified by the resource name your method is currently under, except for keybundle, since there is 2 of them, the `property/{property_id}/keybundle `should be identified as` property_id-keybundle`.
 
 e.g. If Deya is working on delete property on sprint 4, her repo should be named as `feature-sprint4-deya-property_id-delete`
 

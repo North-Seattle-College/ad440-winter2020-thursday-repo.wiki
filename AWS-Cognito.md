@@ -1,0 +1,86 @@
+# Overview
+AWS Cognito is the authentication management service on AWS.
+
+Using Cognito, user's can sign in directly with a user name and password, third party login is also supported by Cognito.
+
+Cognito consist **user pool** and **identity pool**:
+    * user sign in through a user pool on client, tokens is sent to client after successful authentication
+    * tokens exchanged for AWS credentials via client
+    * client use credentials to access AWS services
+![AWS Cognito work-flow](https://docs.aws.amazon.com/cognito/latest/developerguide/images/scenario-cup-cib2.png)
+
+# User Pool
+
+## Create User Pool
+This create an user directory and allows sign-in, sign-up on the client.
+
+* On Console, choose **Manage User pools**
+* Choose **Create a user pool** on top-right
+* Name the user pool and choose **Review defaults**
+* On top-left, in **Attributes**, choose **Email address or phone number** and **Allow email addresses**, then choose **Next step**
+* On top-left, choose **Review**, then **Create pool**
+
+## Add an App to Enable the Hosted Web ui
+This adds a client to use the user pool.
+* On Console, from **Manage User Pools**/**General settings**/**App clients**, choose **Add an app client**
+* Name your app, clear the option **Generate client secret**, choose **Create app client**
+* Note the **App client ID**
+* Choose **Return to pool details**
+* **Configure the app**
+    a. In **App client setting**, select **Cognito User Pool** as the **Enabled Identity Providers**
+    b. Give a callback URL for Cognito authorization server to call after users are authenticated. For a web app, the URL should be SSL secured.
+    c. Select **Authorization code grant** to return an authorization code in exchange of tokens. For mobile, it is recommended to couple this with Proof Key for Code Exchange ([PKCE](https://tools.ietf.org/html/rfc7636)).
+       Under **Allowed OAuth Flow** select **Implicit grant** to have user pool JSON web tokens(JWT) return to client from Cognito.
+       Both **Authorization code grant** and **Implicit grant** can be enabled at the same time, and use as needed. Select the check boxes for all of the **Allowed OAuth scopes**.
+    d. **Save changes**
+* **Configure a user pool domain**
+    a. On the **Domain name** page, type a domain prefix that's available
+    b. Note the complete domain address
+    c. **Save changes**
+
+Sign-in page can be viewed with following URL,`response_type=code` for the authorization code grant.
+
+`https://your_domain/login?response_type=code&client_id=your_app_client_id&redirect_uri=your_callback_url`
+
+`response_type=token`, on the other hand, is for the implicit code grant. The user pool tokens are returned to web browser's address bar.
+
+JWT can be found after `#idtoken=` parameter in the response. 
+
+## Customizing the Built-in Sign-in and Sign-up Webpages
+[See reference here for official doc.](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-app-ui-customization.html)
+
+# Identity Pools
+
+## Create Federated Identities
+This allows you to create unique identities and assign permissions for users. With an identity pool, a temporary credential with pre-defined permissions to directly access other AWS services or access API.
+
+* On Cognito console, **Manage Identity Pools**/**Create new identity pool**
+* Name the pool
+* **Enable access to unauthenticated identities** from **Unauthenticated identities** (Sprint 3)
+* configure [**Authentication providers**](https://weekly.elfitz.com/2019/01/28/how-to-protect-an-api-via-cognito-federated-identities-and-test-it-in-paw-postman/)
+* **Create Pool**
+* Choose **Allow** to create 2 default roles associated with your identity pool - one for authenticated, one for unauthenticated. These default roles provide your identity pool access to Amazon Cognito Sync.
+
+## Install the AWS SDK
+[Set up SDK for JS (node)](http://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-up.html)
+[Role-Based Access Control (RBAC) and React Apps](https://auth0.com/blog/role-based-access-control-rbac-and-react-apps/)
+
+## Getting Credentials
+Cognito identity pool allows user user pool identity tokens to exchange (authenticated) credentials through AWS Security Token Service (AWS STS) 
+
+### JavaScript
+Use `AWS.CognitoIdentityCredentials` to authenticate users. [See details at JS section](https://docs.aws.amazon.com/cognito/latest/developerguide/getting-credentials.html)
+
+To retrieve a Cognito Identity:
+
+`var identityId = AWS.config.credentials.identityId;`
+
+# Amazon Cognito Sync (need confirmation, looks like AWS what new project to use App Sync instead)
+This allows you to save end user data in key-value pairs dataset, and the data is associated with a Cognito identity. The dataset can be up to 1MB, and max 20 datasets per identity.
+
+The Sync client then creates a local cache for the identity data. This allows your app the ability to work offline, and when called to synchronize method, changes are sync in push-pull fashion. 
+
+### JavaScript
+* [Sync Manager](https://github.com/aws/amazon-cognito-js) library must be included in the project
+* Create a credential provider
+* Initialized the Sync Manager: `var syncManager = new AWS.CognitoSyncManager();`

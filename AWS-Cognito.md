@@ -27,15 +27,25 @@ This adds a client to use the user pool.
 * Note the **App client ID**
 * Choose **Return to pool details**
 * **Configure the app**
+
     a. In **App client setting**, select **Cognito User Pool** as the **Enabled Identity Providers**
+
     b. Give a callback URL for Cognito authorization server to call after users are authenticated. For a web app, the URL should be SSL secured.
+
     c. Select **Authorization code grant** to return an authorization code in exchange of tokens. For mobile, it is recommended to couple this with Proof Key for Code Exchange ([PKCE](https://tools.ietf.org/html/rfc7636)).
+
        Under **Allowed OAuth Flow** select **Implicit grant** to have user pool JSON web tokens(JWT) return to client from Cognito.
+
        Both **Authorization code grant** and **Implicit grant** can be enabled at the same time, and use as needed. Select the check boxes for all of the **Allowed OAuth scopes**.
+
     d. **Save changes**
+
 * **Configure a user pool domain**
+
     a. On the **Domain name** page, type a domain prefix that's available
+
     b. Note the complete domain address
+
     c. **Save changes**
 
 Sign-in page can be viewed with following URL,`response_type=code` for the authorization code grant.

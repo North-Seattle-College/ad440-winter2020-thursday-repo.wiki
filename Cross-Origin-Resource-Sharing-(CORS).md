@@ -119,4 +119,5 @@ boto3, use API Gateway(V1) code.
 `)`
 
 # Use of Wild Card In CORS
-Only '*' is allowed wild card, other regex like '*.exxsite.com' is not supported.
+Only '\*' is allowed wild card, other regex like '\*.exxsite.com' is not supported.
+To enable wild card for a domain, just put it as `https://exxsite.com` which will accept all subdomains with the same base root.

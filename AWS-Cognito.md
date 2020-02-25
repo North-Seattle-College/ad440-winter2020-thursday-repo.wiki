@@ -52,9 +52,9 @@ This adds a client to use the user pool.
 
 Sign-in page can be viewed with following URL,`response_type=code` for the authorization code grant.
 
-`{domainName}/login?client_id={clientId}&response_type=code&scope=email+openid&redirect_uri={callback url}`
+`{domainName}/login?client_id={clientId}&response_type=token&scope=email+openid&redirect_uri={callback url}`
 
-
+response_type=token reflex you want the id token as response.
 JWT can be found after `#idtoken=` parameter in the response. 
 
 ## Customizing the Built-in Sign-in and Sign-up Webpages

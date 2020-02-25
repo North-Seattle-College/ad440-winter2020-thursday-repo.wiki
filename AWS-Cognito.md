@@ -30,7 +30,7 @@ This adds a client to use the user pool.
 
     1. In **App client setting**, select **Cognito User Pool** as the **Enabled Identity Providers**
 
-    2. Give a callback URL for Cognito authorization server to call after users are authenticated. For a web app, the URL should be SSL secured.
+    2. Give a callback URL for Cognito authorization server to call after users are authenticated. For a web app, the URL should be SSL secured. A logout page can also be assigned.
 
     3. Select **Authorization code grant** to return an authorization code in exchange of tokens. For mobile, it is recommended to couple this with Proof Key for Code Exchange ([PKCE](https://tools.ietf.org/html/rfc7636)).
 
@@ -42,17 +42,18 @@ This adds a client to use the user pool.
 
 * **Configure a user pool domain**
 
-    1. On the **Domain name** page, type a domain prefix that's available
+    1. On the **Domain name** page, choose **Use your own domain**
 
-    2. Note the complete domain address
+    2. auth.{projectroot} is used, and *.{projectroot} cert is used for certification
+
+    3. use the cloud front url, and construct an A type alias with auth.{projectroot} in R53
 
     3. **Save changes**
 
 Sign-in page can be viewed with following URL,`response_type=code` for the authorization code grant.
 
-`https://keyzapp.auth.us-west-2.amazoncognito.com/login?response_type=code&client_id=2ctco44jlam5f8f06aegi1gnmt&redirect_uri=www.2edusite.com`
+`{domainName}/login?client_id={clientId}&response_type=code&scope=email+openid&redirect_uri={callback url}`
 
-`response_type=token`, on the other hand, is for the implicit code grant. The user pool tokens are returned to web browser's address bar.
 
 JWT can be found after `#idtoken=` parameter in the response. 
 

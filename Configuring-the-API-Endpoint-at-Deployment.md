@@ -15,8 +15,8 @@ In our .travis.yml config file we have a job called deploy_s3 which deploys our 
 ## Files Affected
 There are three files that are used to implement the configuration of the API Endpoint at deploy time.  
 
-- The first file is the apiurlbase.js file. This file set's the base url variable which will be used throughout the react application.  It simply says that if REACT_APP_API_ENDPOINT exists, use that endpoint.  If it doesn't use www.api.2edusite.com/dev/.
+- The first file is the **apiurlbase.js** file. This file set's the base url variable which will be used throughout the react application.  It simply says that if REACT_APP_API_ENDPOINT exists, use that endpoint.  If it doesn't use www.api.2edusite.com/dev/.
 
-- The second file is the build_end.sh bash script.  This file is used by Travis CI in the deploy s3 bucket job to determine which branch is being built, and to build a .env file for the React Apps usage.  The .env file will determine what the value of REACT_APP_API_ENDPOINT is.
+- The second file is the **build_end.sh** bash script.  This file is used by Travis CI in the deploy s3 bucket job to determine which branch is being built, and to build a .env file for the React Apps usage.  The .env file will determine what the value of REACT_APP_API_ENDPOINT is.
 
-- Lastly the third file is the .travis.yml.  We added a line in this file which executes the build_env.sh script in the deploy_s3 job.   
+- Lastly the third file is the **.travis.yml.**  We added a line in this file which executes the build_env.sh script in the deploy_s3 job.   

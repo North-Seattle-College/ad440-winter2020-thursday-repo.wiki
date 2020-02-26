@@ -13,7 +13,7 @@ The Lambda Automation service is made up of two scripts and one zip file, "creat
 ## create-lambda-function.py
 This is the main scripts. Run this script to build a new Lambda function. The script requires only one command line argument:
 
-* The name of the Lambda function you are creating, e.g. feature-sprint[1-9]-api-<>-<ACTION>
+* The name of the Lambda function you are creating, e.g. feature-sprint{number}-api-{resourceName}-{method}
 
 This script calls the create-iam-role.py first to obtain an "AIM Role ARN" and then uses this return value to construct a new Lambda function. Upon successful completion of the script, the response will output to the console detailed information on the new Lambda function in JSON format.
 

@@ -17,8 +17,25 @@ This generates a url for hosted login page in the following format:
 
 `{domain name}/login?client_id={client id}&response_type=token&redirect_uri={callback}`
 
+_For testing purpose, https://www.example.com is added to callback urls._
+
 ## Client Id
 The client id for the project is can be found under **Cognito/ User Pools console/App integration/App client settings/ID**.
 
 # To Test
-For testing purpose, go to **Cognito/ User Pools console/App integration/App client settings** find client ID and change the **Callback URL(s)
+* For testing purpose, go to **Cognito/ User Pools console/App integration/App client settings** find client ID.
+Construct the hosted login page url in following format:
+
+`https://auth.{root domain}/login?client_id={client id}&response_type=token&redirect_uri=www.example.com`
+
+* Sign up with a functional email address, this will prompt Cognito send a verification link to the email address you provided.
+
+* Click the link and verify your email account
+
+* Sign in with your email and password
+
+* You should see a page start with _Example Domain This domain is for use in illustrative examples..._
+
+* Note in the address bar the `https://www.example.com/#id_token=` followed by a string value (your token) which is used later for authorization purpose in next sprint.
+
+* Under **Cognito/ User Pools console/General settings/Users and groups** you should see a new user, click on user name, you will be able to see the email and other info provided during sign up. (You may have to refresh your web page to see the new user)

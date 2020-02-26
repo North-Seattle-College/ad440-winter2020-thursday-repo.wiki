@@ -11,4 +11,6 @@ Both **Authorization code grant** and **Implicit grant** are chosen as OAuth flo
 OAuth scope is email and openid.
 
 ## Domain and URLs
-We use auth.{rootdomain} as the domain name, and auth.{rootdomain}/logout and auth.{rootdomain}/callback for logout and callback respectively.
+We use auth.{rootdomain} as the **domain name**, and auth.{rootdomain}/logout and auth.{rootdomain}/callback for **logout** and **callback** respectively.
+
+This generates a url for hosted login page in the following format:

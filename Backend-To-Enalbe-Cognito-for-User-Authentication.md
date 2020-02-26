@@ -14,3 +14,11 @@ OAuth scope is email and openid.
 We use auth.{rootdomain} as the **domain name**, and auth.{rootdomain}/logout and auth.{rootdomain}/callback for **logout** and **callback** respectively.
 
 This generates a url for hosted login page in the following format:
+
+`{domain name}/login?client_id={client id}&response_type=token&redirect_uri={callback}`
+
+## Client Id
+The client id for the project is can be found under **Cognito/ User Pools console/App integration/App client settings/ID**.
+
+# To Test
+For testing purpose, go to **Cognito/ User Pools console/App integration/App client settings** find client ID and change the **Callback URL(s)

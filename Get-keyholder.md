@@ -1,6 +1,6 @@
 ### Swagger API documentation
 https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
-### GET/keyholde
+### GET/keyholder
 https://api.2edusite.com/feature-sprint3/keyholder
 return: all keyholders ordered by keyholder_id from db
 ## In:

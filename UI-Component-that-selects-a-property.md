@@ -1,8 +1,9 @@
 # Overview
-Get all properties from the API and list the properties. And have a search box that filters the list.
+To get all properties from the API. List them. And have a "Search" box that filters the list.
+The list must be selectable - that is to say, the user can select a single item and click a button that will... 1. Use a callback to return the propertyId 2. destroy the element and remove it from display.
 
 ## Outcome
-Created API calls for GET Property in the FormAddProperty Component
+Created and implemented API calls to GET and POST Properties successfully in the FormAddProperty.js Component.
 
 ### Status
-There is not a specific UI Component that selects a property. However; I will be implementing a component that will display all properties from the currently implemented API call. 
+I will be implementing a component that will display all properties from the currently implemented API call. 

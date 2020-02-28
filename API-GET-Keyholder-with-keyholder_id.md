@@ -1,8 +1,8 @@
 # Swagger 
 [Swagger API Doc](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
-# Test Linke
-[POST/Keybundle](https://api.2edusite.com/feature-sprint2/property/1/keybundle/)
-https://api.2edusite.com/feature-sprint2/property/1/keybundle/
+
+# Test Link
+[GET/KeyHOLDER](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/feature-sprint3/keyholder/1)
 
 # GET Path
 * Remember that keyholder id is automatically generated

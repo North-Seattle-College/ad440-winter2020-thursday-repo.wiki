@@ -1,0 +1,1 @@
+Get all properties from the API and list properties,and have a search box that filters the list.

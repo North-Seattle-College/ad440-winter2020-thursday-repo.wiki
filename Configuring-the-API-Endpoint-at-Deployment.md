@@ -4,7 +4,7 @@ Our application has three different unique deployment environments: Production, 
 ## Environment Variables in React
 When working with React, environment variables are variables that are available through a global process.env Object. You can use these global variables anywhere throughout your react project by typing in process.env.REACT_APP_NAME_OF_VARIABLE.  This is extremely useful for we can create a variable that will be the base point reference for all of our api calls, and we can set that variable when we deploy our application.  So if we are deploying to development then we can set the endpoint to the appropriate variable and likewise for any other environment we are deploying too.  
 
-We create a simple db.js file that will hold our environment variable and export it to anywhere in the code it is needed.  So if our base url endpoint is "https://api.2edusite.com/dev/" Then when you import the db object, all you need to do is add db + "property" to make a call the the property api.  The right hand side of the equation will be the same regardless of the environment we deploy too.  The left hand side will change.
+We create a simple apiurlbase.js file that will hold our environment variable and export it to anywhere in the code it is needed.  So if our base url endpoint is "https://api.2edusite.com/dev/" Then when you import the db object, all you need to do is add db + "property" to make a call the the property api.  The right hand side of the equation will be the same regardless of the environment we deploy too.  The left hand side will change.
 
 The idea behind this is that instead of having to go in and rewrite all the code each time a call is made to the api, you simply have one source of truth throughout the entire app as to what that endpoint is.  All api calls will be made to the same endpoint.  
 ## Setting the Environment variables in Travis CI
@@ -20,3 +20,13 @@ There are three files that are used to implement the configuration of the API En
 - The second file is the **build_end.sh** bash script.  This file is used by Travis CI in the deploy s3 bucket job to determine which branch is being built, and to build a .env file for the React Apps usage.  The .env file will determine what the value of REACT_APP_API_ENDPOINT is.
 
 - Lastly the third file is the **.travis.yml.**  We added a line in this file which executes the build_env.sh script in the deploy_s3 job.   
+
+## **UI Team** Using the Environment variable within your React App
+The apiurlbase.js file is in the UI/src/ directory
+You would import it into your Javascript file and use it like the example below
+
+```
+import apiurlbase from "../apiurlbase.js";
+
+var url = apiurlbase + "/property/";
+```

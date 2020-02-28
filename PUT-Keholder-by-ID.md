@@ -2,6 +2,7 @@ API is handled via node app.
 
 Endpoint:
 https://api.2edusite.com/dev/keyholder/{id}
+keyholder_id is required part of the path
 
 Create node app on command line:
 npm init
@@ -35,7 +36,7 @@ PUT request performs a query:
 UPDATE keyholder SET first_name=?,last_name=?,email=?,phone=?, keyholder_type_id=? WHERE keyholder_id=?;
 
 
-Expected result  status code and keyholder object with new values:
+Expected result  status code and keyholder object with updated values:
 
  {
 
@@ -53,4 +54,4 @@ Expected result  status code and keyholder object with new values:
  
 }
 
-[PUT/keyholder/{id} index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/development/API/property/GET/GetAllProperties/index.js)
+[PUT/keyholder/{id} index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint3-anu-keyholder_id-put/API/keyholder/PUT/index.js)

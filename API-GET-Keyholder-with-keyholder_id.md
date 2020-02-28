@@ -12,7 +12,7 @@ Data types and example JSON below:
 
 * keyholder_id INT(11)
 
-{
+* {
 'keyholder_id':'1'
 }
 

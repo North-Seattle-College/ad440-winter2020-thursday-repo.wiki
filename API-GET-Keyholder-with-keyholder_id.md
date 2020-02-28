@@ -4,9 +4,10 @@
 [POST/Keybundle](https://api.2edusite.com/feature-sprint2/property/1/keybundle/)
 https://api.2edusite.com/feature-sprint2/property/1/keybundle/
 
-# Post Body is in JSON raw format: 
-** keyholder id is automatically generated
-** keyholder id must be in the event body in order to perform successful GET request
+# GET Path
+* Remember that keyholder id is automatically generated
+* keyholder id is a required parameter in order to perform successful GET request
+
 Data types and example JSON below: 
 
 * keyholder_id INT(11)
@@ -16,7 +17,8 @@ Data types and example JSON below:
 }
 
 # Out
-200 OK if successful
+* 200 OK if successful
+* 400 Unsuccessful
 
 # How to test in Postman: 
 * Enter in Params for database connection

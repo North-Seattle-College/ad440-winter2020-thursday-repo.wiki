@@ -56,4 +56,7 @@ For **Cognito_Keyzapp_Employee** and **Cognito_Keyzapp_Keyholder** has assign cu
 * Keyholder is associated with role Cognito_Keyzapp_Keyholder
 
 ## Identity Pool
+**Authentication providers** is set to the Cognito User Pool, **Authenticated role selection** is set to Choose r`ole from token`, **Role resolution** is set to `DENY`.
 
+## Output
+In addition to the id token, the call back contain an additional access token, which contain the user role info.

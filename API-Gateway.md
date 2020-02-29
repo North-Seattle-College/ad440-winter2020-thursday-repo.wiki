@@ -185,3 +185,18 @@ This allows you to use your custom domain to invoke your APIs.
 `aws route53 change-resource-record-sets --hosted-zone-id ｛Your_Hosted_Zone_ID｝--change-batch {file://path/to/your/setup-dns-record.json}`
 
 (see Route53 Export section for how to export your current zone file)
+
+# Response Code Handling
+Response code handling in API Gateway is base on the regex of the header of the response, list of currently agreed code/keyword list as follow (keyword is agreed to be put in the very front of the header):
+
+* 200: Default
+* 201: Created
+* 204: No Content
+* 400: Bad Request
+* 404: Not Found
+* 405: Not Allowed
+* 500: Server Error
+
+The current work flow for handling the error codes is that the API team put the response code for their method in the swagger, Devops team runs `cors_enable_apiGateway.py` which scan over all resources' methods' response codes and implemented keyword regex (alone with CORS header parameters). 
+
+If new error code currently is not a part of the list above needs to be added, or if the pattern for regex needs to be changed, the API team needs to notify the Devops team responsible personal.

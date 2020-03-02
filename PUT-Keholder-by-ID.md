@@ -20,7 +20,7 @@ Next package all files together into a zip file. Log into AWS and go to lamda fu
 
 Next add environment variables. From your DevOps you need:
 
-`RDS_HOSTNAME,`
+`RDS_HOST,`
 
 `RDS_PORT,`
 
@@ -33,14 +33,10 @@ Next add environment variables. From your DevOps you need:
 Add the code for index.js. Reference module for connecting to database, reference environment variables and add query in an export handler. In current case the API Gateway handles response codes (handed to DevOps team as [swagger.yaml](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)) and CORS headers keeping the API slim and minimal.
 
 PUT request performs a query:
-UPDATE keyholder SET first_name=?,last_name=?,email=?,phone=?, keyholder_type_id=? WHERE keyholder_id=?;
+UPDATE keyholder SET first_name =? , last_name =? , email =? , phone =? , keyholder_type_id =? WHERE keyholder_id = keyholder_id
 
-
-Expected result  status code and keyholder object with updated values:
-
+keyholder_id is passed as part of the path and the data to be updated needs to be passed as json:
  {
-
-"keyholder_id": 8,
 
 "first_name": "Bob",
 
@@ -50,8 +46,12 @@ Expected result  status code and keyholder object with updated values:
 
 "phone": "123",
 
-"keyholder_type": 2
+"keyholder_type_id": 2
  
 }
+
+Expected result is:
+"Rows matched: 1  Changed: 1  Warnings: 0"
+
 
 [PUT/keyholder/{id} index.js code](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/blob/feature-sprint3-anu-keyholder_id-put/API/keyholder/PUT/index.js)

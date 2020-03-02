@@ -35,8 +35,9 @@ Add the code for index.js. Reference module for connecting to database, referenc
 PUT request performs a query:
 UPDATE keyholder SET first_name =? , last_name =? , email =? , phone =? , keyholder_type_id =? WHERE keyholder_id = keyholder_id
 
-keyholder_id is passed as part of the path and the data to be updated needs to be passed as json:
- {
+keyholder_id is passed as part of the path and the data to be updated needs to be passed in the body of the request as json:
+ 
+{
 
 "first_name": "Bob",
 

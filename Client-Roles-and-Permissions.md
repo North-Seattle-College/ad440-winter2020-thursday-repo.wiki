@@ -39,17 +39,17 @@ These roles are implemented via Cognito User Pool, Identity Pool and IAM Roles a
 
 There are 3 roles implemented corresponding to the demands:
 
-**Administrator** - **Cognito_Keyzapp_Administrator**
+**Administrator** - **cognito_userpool_admin**
 
-**Employee** - **Cognito_Keyzapp_Employee**
+**Employee** - **cognito_userpool_employee**
 
-**Keyholder** - **Cognito_Keyzapp_Keyholder**
+**Keyholder** - **cognito_userpool_keyholder**
 
-For **Cognito_Keyzapp_Employee** and **Cognito_Keyzapp_Keyholder** has assign custom policy **API_Employee_Access** and **API_Kyeholder_Access** which limits the employee access to only GET and PUT methods of the API, and keyholder only to GET methods of the API.
+For **cognito_userpool_employee** and **cognito_userpool_keyholder** has assign custom policy **API_Employee_Access** and **API_Kyeholder_Access** which limits the employee access to only GET and PUT methods of the API, and keyholder only to GET methods of the API.
 
 # Implementation of IAM Roles in Cognito
 ## User Pools
-3 new users `admin, employee, keyholder` are created in the Cognito User Pool. 3 new (users) groups `Administrator, Employee, Keyholder` are created with precedence 1, 3, 5. Users are assigned into corresponding groups, if a user is in multiple group the role associated with the lowest precedence group will be applied.
+3 new users `admin, employee, keyholder` are created in the Cognito User Pool. 3 new (users) groups `Administrator, Employee, Keyholder` are created with precedence 10, 20, 30. Users are assigned into corresponding groups, if a user is in multiple group the role associated with the lowest precedence group will be applied.
 
 * Administrator is associated with role Cognito_Keyzapp_Admin
 * Employee is associated with role Cognito_Keyzapp_Employee

@@ -86,12 +86,3 @@ To retrieve a Cognito Identity:
 
 `var identityId = AWS.config.credentials.identityId;`
 
-# Amazon Cognito Sync (need confirmation, looks like AWS what new project to use App Sync instead)
-This allows you to save end user data in key-value pairs dataset, and the data is associated with a Cognito identity. The dataset can be up to 1MB, and max 20 datasets per identity.
-
-The Sync client then creates a local cache for the identity data. This allows your app the ability to work offline, and when called to synchronize method, changes are sync in push-pull fashion. 
-
-### JavaScript
-* [Sync Manager](https://github.com/aws/amazon-cognito-js) library must be included in the project
-* Create a credential provider
-* Initialized the Sync Manager: `var syncManager = new AWS.CognitoSyncManager();`

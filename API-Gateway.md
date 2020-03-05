@@ -44,7 +44,7 @@ You will see a **/-GET-Method Execution** pane:
 ![](https://docs.aws.amazon.com/apigateway/latest/developerguide/images/apigateway-get-method-execution-boxes.png)
 
 ## Script Method
-This section will be filled in the future.
+Run intergration_type_set_stgVar.py in ./Automation/api_gateway/ 
 
 # Deploy REST API
 Once your API is created, you can deploy using the following method:
@@ -58,7 +58,7 @@ Once your API is created, you can deploy using the following method:
 You can either choose the **Invoke URL** on the **Stage Editor** to test the API, or you can use a tool like cURL or POSTMAN to test the API
 
 ## Script Method
-This section will be filled in the future.
+This step has to be done manually as boto3 api-gateway v1 api does not allow the setting of autoDeployment.
 
 # Path
 
@@ -71,7 +71,7 @@ This section will be filled in the future.
 6. select **Create Resource
 
 ## Script Method
-This section will be filled in the future.
+This can be set by deploy new swagger to the gateway.
 
 # Stage Variables
 The API Gateway Stage Variables allows the API Gateway routing to different Lambda functions base on client side access of gateway stage. This confronts to our development paradigm. 
@@ -95,7 +95,9 @@ To add a stage variable go to **Stages** on left side bar:
 6. Click check mark on the right
 
 ## Script Method
-This section will be filled in the future.
+Run stage_build_apiGateway.py in ./Automation/api_gateway/ for building stage
+
+Run lambda_stage_cariable_enable_apiGateway.py in ./Automation/api_gateway/ to allow invocation of lambdas for the stage.
 
 # Method Request
 Method request allows you to set up how your API is parsing the http communications that are coming from the client and pass it to the backend (Lambdas).
@@ -114,7 +116,7 @@ Method request allows you to set up how your API is parsing the http communicati
 * On **Resources/Method Execution/Method Request** under the **Requst Body** dropdown click to add the model
 
 ## Script Method
-This section will be filled in the future.
+deploy via swagger
 
 # Mapping Template
 Used the following template: [How to create a Request object for your Lambda event from API Gateway](https://kennbrodhagen.net/2015/12/06/how-to-create-a-request-object-for-your-lambda-event-from-api-gateway/)
@@ -200,3 +202,6 @@ Response code handling in API Gateway is base on the regex of the header of the 
 The current work flow for handling the error codes is that the API team put the response code for their method in the swagger, Devops team runs `cors_enable_apiGateway.py` which scan over all resources' methods' response codes and implemented keyword regex (alone with CORS header parameters). 
 
 If new error code currently is not a part of the list above needs to be added, or if the pattern for regex needs to be changed, the API team needs to notify the Devops team responsible personal.
+
+## Script Method
+Run cors_enable_apiGateway.py in ./Automation/api_gateway/ 

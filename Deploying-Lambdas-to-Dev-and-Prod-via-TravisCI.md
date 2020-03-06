@@ -44,6 +44,8 @@ There are four key steps that we will need to follow in order to deploy our lamb
 - To do this we will walk the whole API directory structure looking for sub directories that contain and index.js file.  If there is an index.js file we know we have reached an individual lambda function.  We will add that directory's path to our list of lambdas to deploy.
 - Once we have our list of directories with lambdas to deploy, we will generate the names of our lambdas from the directory path.  For instance, if the directory looks like ./API/keyholder/id/get, then the name of the lambda function will be dev-keyholder_id-get for the development environment and prod-keyholder_id-get for the production environment.  
 
+***
+
 **for each lambda we will need to do the following**
 2. run npm install in the directory of the lambda function:
 We will need to install all the libraries that enable our lambda function to operate properly. 

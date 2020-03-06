@@ -37,3 +37,11 @@ jobs:
 ```
 
 ## DeployLambdas Python Script
+There are 
+
+####1. Locate all the lambdas and create a list to deploy
+
+**for each lambda we will need to do the following**
+####2. run npm install in the directory of the lambda function.
+####3. Make a zip file from an array of Bytes of the contents in the lambda directory
+####4. Deploy the lambda function.

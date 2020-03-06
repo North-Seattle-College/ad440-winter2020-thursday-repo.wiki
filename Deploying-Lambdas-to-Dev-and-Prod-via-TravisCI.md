@@ -8,14 +8,14 @@ We need a way to automate the deployment of our backend services to the developm
 ## TravisCI Script
 There are four important pieces that we will not to add to our travis script in order to deploy all of our lambdas.  
 1. Create a job that will deploy the Lambdas.  We will call this job deploy_dev_prod_lambdas.  Under the Jobs section of our travis.yml, we should create a new job.  It ought to look something like this:
-```jobs:```
-  ```include:```
-  ```- name: deploy_dev_prod_lambdas```
+```jobs:
+    include:
+    - name: deploy_dev_prod_lambdas```
 2. Tell TravisCI only to deploy the lambdas if the changes are on the development or master branch.  We can do this through an if clause in our travisCI deploy_dev_prod_lambdas job like such:
 `if: branch IN (master, development)`
 3. We will need to install a few libraries in TravisCI's environment in order to run our python script.  We need to install boto3, and pynpm.  You must add the --user tag when you tell travis to install these libraries.  The installation commands will look like this:
-`before_install:
+```before_install:
       - pip install boto3 --user
-      - pip install pynpm --user`
+      - pip install pynpm --user```
 
 ## DeployLambdas Python Script

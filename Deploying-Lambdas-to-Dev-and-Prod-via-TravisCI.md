@@ -2,8 +2,11 @@
 We need a way to automate the deployment of our backend services to the development and production environments when there are changes to the development and master branches.  When a change is made to either the development or master branch in our repo, TravisCI should trigger the deployment of all our API Lambda functions.  The deployment should update the function code.  (As of sprint #4, the script should update the functions.  It should not create the function if it doesn't yet exist in AWS.  That will come at a later sprint.)
 
 ## For the API Team
+You will not need to deploy your own lambda functions to the development and production environments.  The TravisCI configuration and accompanying scripts will do all of that for you.  You simply need to write your code and follow naming conventions.
 
 ### The importance of naming conventions!
+**It is extremely important to follow naming conventions!**
+The script to deploy our projects Lambda functions is dependent upon our naming conventions and directory structure conventions.  if you don't follow the conventions, it's likely the build will fail or your lambda function will not be deployed resulting in an incomplete application.
 
 ## TravisCI Script
 There are four important pieces that we will not to add to our travis script in order to deploy all of our lambdas.  

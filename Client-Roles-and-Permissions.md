@@ -59,4 +59,6 @@ For **cognito_userpool_employee** and **cognito_userpool_keyholder** has assign 
 **Authentication providers** is set to the Cognito User Pool, **Authenticated role selection** is set to Choose r`ole from token`, **Role resolution** is set to `DENY`.
 
 ## Output
-In addition to the id token, the call back contain an additional access token, which contain the user role info.
+In addition to the id token, the call back contain an additional access token, which contain the user role info. These token are set to be expired in 1 hour (this cannot be changed). If the app wants to remain persistent connection, a refresh token is needed for the client to refresh the not expired tokens. (So this has to be done every hour before the hour ends)
+
+Tokens can be acquired currently for development purpose (temporary solution) by the method described in the Slack channel.

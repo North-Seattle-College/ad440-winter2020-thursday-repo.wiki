@@ -7,7 +7,7 @@ To use an Amazon Cognito user pool with the API, you must first create an author
 
 The identity token is used to authorize API calls based on identity claims of the signed-in user. The access token is used to authorize API calls based on the custom scopes of specified access-protected resources. For more information, see Using Tokens with User Pools and Resource Server and Custom Scopes.
 
-How to implement:
+How to implement: (https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-enable-cognito-user-pool.html)
 * Use the Amazon Cognito console, CLI/SDK, or API to create a user pool—or use one that's owned by another AWS account.
 * Use the API Gateway console, CLI/SDK, or API to create an API Gateway authorizer with the chosen user pool.
 * Use the API Gateway console, CLI/SDK, or API to enable the authorizer on selected API methods.

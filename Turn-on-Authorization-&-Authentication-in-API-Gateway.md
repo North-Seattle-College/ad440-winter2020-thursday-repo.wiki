@@ -13,5 +13,5 @@ How to implement: (https://docs.aws.amazon.com/apigateway/latest/developerguide/
 * Use the API Gateway console, CLI/SDK, or API to enable the authorizer on selected API methods.
 
 To call any API methods with a user pool enabled, your API clients perform the following tasks:
-* Use the Amazon Cognito CLI/SDK, API, web interface or follow the wiki(https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/Configure-Backend-To-Enalbe-Cognito-for-User-Authentication) to sign a user in to the chosen user pool, and obtain an identity token (id_token parameter) as currently Gateway authorizer is set to authorize request via identity token.
+* Use the Amazon Cognito CLI/SDK, API, web interface or follow the [wiki](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/Configure-Backend-To-Enable-Cognito-for-User-Authentication) to sign a user in to the chosen user pool, and obtain an identity token (id_token parameter) as currently Gateway authorizer is set to authorize request via identity token.
 * Use a client-specific framework to call the deployed API Gateway API and supply the appropriate token in the Authorization header.

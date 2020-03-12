@@ -24,5 +24,7 @@ deploy:
         branch: $TRAVIS_BRANCH
 ```
 
+The documentation regarding S3 deployment via TravisCI can be found [here](https://docs.travis-ci.com/user/deployment/s3/)
+
 ## Lambda Deployment
 The deployment of the applications Lambda Functions to AWS can be found [here](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/Deploying-Lambdas-to-Dev-and-Prod-via-TravisCI)

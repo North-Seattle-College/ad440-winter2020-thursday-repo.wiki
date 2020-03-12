@@ -1,5 +1,8 @@
 # Deploying the Whole application to Production and Development Environments via TravisCI
 
+## For the UI Team & Lambda Team
+Everything is automated in TravisCI, so long as you **don't push any breaking changes** to the development or master branches, then TravisCI will successfully deploy the latest UI changes to the appropriate environment.  However, if there is a **breaking change**, then the build will fail and the application will not deploy.  A **breaking change** is a change that would cause the app to fail to load when you run npm start in the command at the root level of the React application.  
+
 ## Deploying the React application to the appropriate AWS S3 bucket
 - There two different deploy jobs in our TravisCI script: deploy_prod_s3 & deploy_dev_s3 which deploy our front end React application to an appropriate s3 bucket set to host a static website.  
 - After the job is named (either _deploy_prod_s3_ or _deploy_dev_s3_), a script is run which determines the api endpoint based on the Repo branch that TravisCI is building.  Details on how the script works to set the API Endpoint can be found [here](https://github.com/North-Seattle-College/ad440-winter2020-thursday-repo/wiki/Configuring-the-API-Endpoint-at-Deployment).

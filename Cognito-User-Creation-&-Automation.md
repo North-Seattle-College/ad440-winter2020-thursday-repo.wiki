@@ -4,18 +4,18 @@ Different user types are need for access to the database. The users 'keyholder',
 
 ## Prerequisites
 
-    Sign-up for and have access to necessary resources, e.g. Cognito.
-    A set of existing Groups with assigned roles.
+1. Sign-up for and have access to necessary resources, e.g. Cognito.
+1. A set of existing Groups with assigned roles.
 
 ## create_cognito_user.py
 
 This is the main scripts. Run this script to create users and assign them to Groups. Running this script without any arguments will not produce any output or take any action. To do so, one or more of the following optional commands must be used.
 
-# Mutually Exclusive Commands:
+### Mutually Exclusive Commands:
 -c, --create; Enter this flag on the command line to create the 'admin', 'employee', and 'keyholder' users.
 -u, --user USER; Enter this command followed by the name of the user to create the user.
 
-# Additional Commands
+### Additional Commands
 -a, --add; Enter this flag on the command line to add the user/users to their expected groups, this flag must be run with the -c or -u command or no action will be taken.
 -d, --delete DELETE; Enter this command followed by the name of the user to delete the user.
 

@@ -4,8 +4,8 @@ Different user types are need for access to the database. The users 'keyholder',
 
 ## Prerequisites
 
-1. Sign-up for and have access to necessary resources, e.g. Cognito.
-1. A set of existing Groups with assigned roles.
+1.  Sign-up for and have access to necessary resources, e.g. Cognito.
+1.  A set of existing Groups with assigned roles.
 
 ## create_cognito_user.py
 
@@ -22,6 +22,14 @@ This is the main scripts. Run this script to create users and assign them to Gro
 -a, --add; Enter this flag on the command line to add the user/users to their expected groups, this flag must be run with the -c or -u command or no action will be taken.
 
 -d, --delete DELETE; Enter this command followed by the name of the user to delete the user.
+
+### Basic Command Line Inputs
+
+Bulk create users and assign groups: ./create_cognito_user.py -c -a
+
+Create single user without assigning a group: ./create_cognito_user.py -u admin2
+
+Delete user: ./create_cognito_user.py -d admin2
 
 ## set_user_attributes.py
 

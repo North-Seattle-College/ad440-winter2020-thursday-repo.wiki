@@ -13,9 +13,9 @@ This is the main scripts. Run this script to create users and assign them to Gro
 
 ### Mutually Exclusive Commands:
 
--c, --create; Enter this flag on the command line to create the 'admin', 'employee', and 'keyholder' users.
+-c, --create; Enter this flag on the command line to create the 'admin', 'employee', and 'keyholder' users. User will be asked to input a single password to replace the temporary password created for each Cognito user created.
 
--u, --user USER; Enter this command followed by the name of the user to create the user.
+-u, --user USER; Enter this command followed by the name of the user to create the cognito user. User will be required to input email and password for new cognito user.
 
 ### Additional Commands
 

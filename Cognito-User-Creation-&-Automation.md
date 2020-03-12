@@ -25,11 +25,9 @@ This is the main scripts. Run this script to create users and assign them to Gro
 
 ### Basic Command Line Inputs
 
-Bulk create users and assign groups: ./create_cognito_user.py -c -a
-
-Create single user without assigning a group: ./create_cognito_user.py -u admin2
-
-Delete user: ./create_cognito_user.py -d admin2
+1. Bulk create users and assign groups: ./create_cognito_user.py -c -a
+1. Create single user without assigning a group: ./create_cognito_user.py -u admin2
+1. Delete user: ./create_cognito_user.py -d admin2
 
 ## set_user_attributes.py
 
@@ -40,3 +38,12 @@ This script is called by the create_cognito_user.py script. This script updates 
 This script is called by the create_cognito_user.py script. It finds all groups in the 'User Pool' and creates a Python dictionary containing the name of each group (key of the dict) and the precedence of that group (value of the dict). The main script uses this dictionary to assign the users to the correct groups.
 
 This pre-existing role is attached to each Lambda Function. The lambda-rds-policy is attached to this role to provide Aurora Database access.
+
+## Test Considerations
+
+1. Create users with and without assigning groups :: expected: users are created with and without group assignments
+1. Attempt to create user that already exists :: expected: error as user already exists
+1. Create and delete users in the same command :: expected: user added, user deleted
+1. Create user with capitol letters :: expected: user is created with all lowercase
+1. Input email with invalid format :: expected: error is produced
+1. Input password with invalid format :: expected: error is produced

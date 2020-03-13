@@ -2,10 +2,10 @@
 [Swagger API Doc](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
 
 # Test Link
-DELETE/Keyholder:(https://api.2edusite.com/feature-sprint4/keyholder/3)
-https://api.2edusite.com/feature-sprint2/property/1/keybundle/
+DELETE/Keyholder: https://api.2edusite.com/feature-sprint4/keyholder/3
 
-# Delete Body is in JSON raw format: 
+
+# Delete input in path is in JSON raw format: 
 Data types and example JSON below: 
 {
 'keyholder_id':'1'

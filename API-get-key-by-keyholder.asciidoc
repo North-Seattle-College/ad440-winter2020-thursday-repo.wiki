@@ -7,7 +7,7 @@ https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
 
 https://api.2edusite.com/feature-sprint4/keyholder/1?allkey=true
 
-**NOTE:  Authorization not working at this time 
+**NOTE:  Authorization not working at this time. There is problem with api gateway configuration
 
 return: all keys by keyholder from db
 

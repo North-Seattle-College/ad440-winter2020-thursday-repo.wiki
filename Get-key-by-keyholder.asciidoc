@@ -1,0 +1,23 @@
+### Swagger API documentation
+https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
+### GET/all keys by keyholder
+https://api.2edusite.com/feature-sprint4/keyholder/1?allkey=true
+return: all keys by keyholder from db
+## In:
+allkey= true ... only to show the keys
+
+
+example: 
+
+https://api.2edusite.com/feature-sprint4/keyholder/1?allkey=true
+
+## Out:
+
+200: ok
+
+    keybundle object returned
+
+500: internal server error
+     
+     database connection issue
+

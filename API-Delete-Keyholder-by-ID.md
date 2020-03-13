@@ -2,7 +2,7 @@
 [Swagger API Doc](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
 
 # Test Link
-[DELETE/Keyholder](https://api.2edusite.com/feature-sprint4/keyholder/3)
+DELETE/Keyholder:(https://api.2edusite.com/feature-sprint4/keyholder/3)
 https://api.2edusite.com/feature-sprint2/property/1/keybundle/
 
 # Delete Body is in JSON raw format: 

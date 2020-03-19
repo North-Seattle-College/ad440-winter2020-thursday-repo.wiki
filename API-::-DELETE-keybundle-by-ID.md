@@ -1,4 +1,4 @@
-# Get Property by ID
+# DELETE Property by ID
 ## Overview
 This function will delete a keybundle from the database by the keybundle_id in the path.
 

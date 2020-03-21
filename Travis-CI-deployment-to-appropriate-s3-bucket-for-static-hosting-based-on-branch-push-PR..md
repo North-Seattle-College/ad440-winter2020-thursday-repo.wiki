@@ -1,6 +1,8 @@
 Travis CI can automatically upload your build to Amazon S3 after a successful build.
 For a configuration, add the following to your .travis.yml with a desired configuration:
 
+***
+
 `env:`
  `CI=false npm run build`
 `language: node_js`

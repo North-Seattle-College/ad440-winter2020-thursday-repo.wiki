@@ -46,16 +46,17 @@ This script is called by the create_cognito_user.py script. It finds all groups 
 ## Test Considerations
 
 1. Create user -n with email -e with/without assigning a group -g :: expected: user created with/without group assignment, email sent to address provided.
-1. Attempt to create user that already exists :: expected: error "User account already exists"
-1. Create and delete users in the same command :: expected: error as these commands are mutually exclusive
+1. Attempt to create user that already exists :: expected: error "User account already exists."
+1. Create and delete users in the same command :: expected: error as these commands are mutually exclusive, "argument -d/--delete: not allowed with argument -n/--new."
 1. Create user with capitol letters :: expected: user is created with all lowercase
-1. Input email -e with invalid format :: expected: user is requested to enter a valid email, invalid email error is produced if 'q' to quit is pressed instead.
+1. Create user -n with/without invalid format email -e :: expected: user is requested to enter a valid email, "Invalid email address format" is produced if 'q' to quit is pressed instead.
 1. Update user -u by adding group -g :: expected: user is added to group
 1. Update user -u by removing group -r :: expected: user is removed from group
-1. View list -l :: expected: list of all groups and their precedencies are displayed
-1. Create user -n by adding invalid -g with valid email -e :: expected: error message and list of valid groups are produced
-1. Update user -u by removing group -g that the username doesn't belong to :: expected: error message is produce 
-1. Delete user -d with valid User Pool ID -p :: expected: confirmation message is sent. If 'y' or 'yes' then user deleted, otherwise not
-1. Create user with invalid User Pool ID -p :: expected: error message is produced
+1. Update user -u without adding -g/ removing -r group :: expected: message "No action taken, add -g {groupname} or -r {groupname} at command line."
+1. View list -l :: expected: list of all groups and their precedencies are displayed.
+1. Create user -n by adding invalid -g with valid email -e :: expected: error message and list of valid groups are produced.
+1. Delete user -d with valid User Pool ID -p :: expected: confirmation message is sent. If 'y' or 'yes' then user deleted, otherwise not.
+1. Create user with invalid User Pool ID -p :: expected: error "User pool {user-pool-id} does not exist." or error for incorrect format.
+1. Delete user -d that doesn't exist :: expected: error "User does not exist."
 
 

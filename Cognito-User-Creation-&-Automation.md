@@ -1,6 +1,6 @@
 ## Introduction
 
-Different user types are need for access to the database. The users 'keyholder', 'employee' and 'admin' will be the user types for this application. Each of these three users will be assigned to different groups with access to specific set of roles. This page describes the process to automate the creation of the users and assigning of the roles.
+The ability to create users and assign them to groups with different roles is needed for access to the database. This page describes the process to automate the creation of a user and assigning that group to a role.
 
 ## Prerequisites
 
@@ -13,31 +13,31 @@ This is the main scripts. Run this script to create users and assign them to Gro
 
 ### Mutually Exclusive Commands:
 
--c, --create; Enter this flag on the command line to create the 'admin', 'employee', and 'keyholder' users. User will be asked to input a single password to replace the temporary password created for each Cognito user created.
+These three commands are mutually exclusive:
+-n, --new; Enter this flag on the command line followed by the user name to create a new user. The user is also required to enter a valid email. A randomly created temporary password will be sent to email entered.
 
--u, --user USER; Enter this command followed by the name of the user to create the cognito user. User will be required to input email and password for new cognito user.
+-u, --user; Enter this command followed by the name of an existing user to add or remove the user from a group. The group name to remove or must also be entered.
 
+-d, --delete; Enter this command followed by the user name to delete 
+
+These two commands are mutually exclusive:
+-g, --group; Enter this command followed by the name of the group to add. Use with new user(--new) and existing user(--user).
+
+-r, --remove; Enter this command followed by the name of the group to remove. Use with the existing user (--user) command.
 ### Additional Commands
 
--a, --add; Enter this flag on the command line to add the user/users to their expected groups, this flag must be run with the -c or -u command or no action will be taken.
+-e, email; Enter this command followed by a valid email when creating a new user (--new). If the email is invalid the script will request a valid email.
 
--d, --delete DELETE; Enter this command followed by the name of the user to delete the user.
-
+-l, list; Enter this command to get a list of all groups available to the user pool.
 ### Basic Command Line Inputs
 
-1. Bulk create users and assign groups: ./create_cognito_user.py -c -a
-1. Create single user without assigning a group: ./create_cognito_user.py -u admin2
-1. Delete user: ./create_cognito_user.py -d admin2
-
-## set_user_attributes.py
-
-This script is called by the create_cognito_user.py script. This script updates the Email Verified value to True. This activates the user to access the database.
+1. Create user and assign a group: ./create_cognito_user.py -n jbrown -e jb@fakemail.com -g Employee
+1. Remove existing user from a group: ./create_cognito_user.py -u tthumb -r Keyholder 
+1. Delete user: ./create_cognito_user.py -d jbrown
 
 ## list_user_groups.py
 
-This script is called by the create_cognito_user.py script. It finds all groups in the 'User Pool' and creates a Python dictionary containing the name of each group (key of the dict) and the precedence of that group (value of the dict). The main script uses this dictionary to assign the users to the correct groups.
-
-This pre-existing role is attached to each Lambda Function. The lambda-rds-policy is attached to this role to provide Aurora Database access.
+This script is called by the create_cognito_user.py script. It finds all groups in the 'User Pool' and creates a Python dictionary containing the name of each group (key of the dict) and the precedence of that group (value of the dict). The main script uses this dictionary to assign the user to the correct group.
 
 ## Test Considerations
 

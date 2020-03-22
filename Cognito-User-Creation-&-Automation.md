@@ -21,7 +21,7 @@ _These three commands are mutually exclusive:_
 
 -d, --delete; Enter this command followed by the user name to delete 
 
-_These two commands are mutually exclusive:
+_These two commands are mutually exclusive:_
 
 -g, --group; Enter this command followed by the name of the group to add. Use with new user(--new) and existing user(--user).
 

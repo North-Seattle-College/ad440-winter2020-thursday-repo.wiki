@@ -13,7 +13,7 @@ This is the main scripts. Run this script to create users and assign them to Gro
 
 ### Mutually Exclusive Commands:
 
-These three commands are mutually exclusive:
+_These three commands are mutually exclusive:_
 
 -n, --new; Enter this flag on the command line followed by the user name to create a new user. The user is also required to enter a valid email. A randomly created temporary password will be sent to email entered.
 
@@ -21,7 +21,7 @@ These three commands are mutually exclusive:
 
 -d, --delete; Enter this command followed by the user name to delete 
 
-These two commands are mutually exclusive:
+_These two commands are mutually exclusive:
 
 -g, --group; Enter this command followed by the name of the group to add. Use with new user(--new) and existing user(--user).
 

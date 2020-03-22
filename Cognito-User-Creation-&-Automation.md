@@ -46,7 +46,7 @@ This script is called by the create_cognito_user.py script. It finds all groups 
 ## Test Considerations
 
 1. Create user -n with email -e with/without assigning a group -g :: expected: user created with/without group assignment, email sent to address provided.
-1. Attempt to create user that already exists :: expected: error as user already exists
+1. Attempt to create user that already exists :: expected: error "User account already exists"
 1. Create and delete users in the same command :: expected: error as these commands are mutually exclusive
 1. Create user with capitol letters :: expected: user is created with all lowercase
 1. Input email -e with invalid format :: expected: user is requested to enter a valid email, invalid email error is produced if 'q' to quit is pressed instead.

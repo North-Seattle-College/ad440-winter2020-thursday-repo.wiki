@@ -33,6 +33,8 @@ _These two commands are mutually exclusive:_
 -l, list; Enter this command to get a list of all groups available to the user pool.
 ### Basic Command Line Inputs
 
+-p, pool; Enter this command followed by a valid User Pool ID. If this command is not used the User Pool ID for Keyzapp is used by default.
+
 1. Create user and assign a group: ./create_cognito_user.py -n jbrown -e jb@fakemail.com -g Employee
 1. Remove existing user from a group: ./create_cognito_user.py -u tthumb -r Keyholder 
 1. Delete user: ./create_cognito_user.py -d jbrown
@@ -43,9 +45,17 @@ This script is called by the create_cognito_user.py script. It finds all groups 
 
 ## Test Considerations
 
-1. Create users with and without assigning groups :: expected: users are created with and without group assignments
-1. Attempt to create user that already exists :: expected: error as user already exists
-1. Create and delete users in the same command :: expected: user added, user deleted
-1. Create user with capitol letters :: expected: user is created with all lowercase
-1. Input email with invalid format :: expected: error is produced
-1. Input password with invalid format :: expected: error is produced
+Create user -n with email -e with/without assigning a group -g :: expected: user created with/without group assignment, email sent to address provided.
+Attempt to create user that already exists :: expected: error as user already exists
+Create and delete users in the same command :: expected: error as these commands are mutually exclusive
+Create user with capitol letters :: expected: user is created with all lowercase
+Input email -e with invalid format :: expected: user is requested to enter a valid email, invalid email error is produced if 'q' to quit is pressed instead.
+Update user -u by adding group -g :: expected: user is added to group
+Update user -u by removing group -r :: expected: user is removed from group
+View list -l :: expected: list of all groups and their precedencies are displayed
+Create user -n by adding invalid -g with valid email -e :: expected: error message and list of valid groups are produced
+Update user -u by removing group -g that the username doesn't belong to :: expected: error message is produce 
+Delete user -d with valid User Pool ID -p :: expected: confirmation message is sent. If 'y' or 'yes' then user deleted, otherwise not
+Create user with invalid User Pool ID -p :: expected: error message is produced
+
+

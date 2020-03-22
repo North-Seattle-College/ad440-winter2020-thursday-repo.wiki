@@ -31,9 +31,9 @@ _These two commands are mutually exclusive:_
 -e, email; Enter this command followed by a valid email when creating a new user (--new). If the email is invalid the script will request a valid email.
 
 -l, list; Enter this command to get a list of all groups available to the user pool.
-### Basic Command Line Inputs
 
 -p, pool; Enter this command followed by a valid User Pool ID. If this command is not used the User Pool ID for Keyzapp is used by default.
+### Basic Command Line Inputs
 
 1. Create user and assign a group: ./create_cognito_user.py -n jbrown -e jb@fakemail.com -g Employee
 1. Remove existing user from a group: ./create_cognito_user.py -u tthumb -r Keyholder 

@@ -189,7 +189,7 @@ This allows you to use your custom domain to invoke your APIs.
 (see Route53 Export section for how to export your current zone file)
 
 # Response Code Handling
-Response code handling in API Gateway is base on the regex of the header of the response, list of currently agreed code/keyword list as follow (keyword is agreed to be put in the very front of the header):
+Response code handling in API Gateway is base on the regex of the header of the response, list of currently agreed code/keyword list as follow (keyword is case sensitive):
 
 * 200: Default
 * 201: Created

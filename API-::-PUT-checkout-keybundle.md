@@ -25,14 +25,16 @@ During sprint2 our function lives at:
 ### Ingests
 #### Required Parameters: 
 * in path - :keybundle_id
-* in body - JSON with the values for `keyholder_id`, `keybundle_status_id`, and `keybundle_id` to be updated
+* in body - JSON with the values for `keyholder_id`, `keybundle_status_id`, and `keybundle_id` to be updated as well as properly formatted dates
 
 [example]:
 
 >        { 
 >          "keyholder_id": 1, 
 >          "keybundle_status_id": 2, 
->          "keybundle_id": 3, 
+>          "keybundle_id": 3,
+>          "keybundle_checkout_date": "2020-02-01 23:40:01",
+>          "keybundle_due_date": "2020-02-13 23:40:01"
 >        }
 
 

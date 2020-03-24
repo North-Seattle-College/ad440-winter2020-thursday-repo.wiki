@@ -112,4 +112,12 @@ Some of the RBAC cannot be implemented by API Gateway Integration and user pool 
 
 ## Passing Role to Lambdas
 The current request mapping should pass the `cognito:preferred_role` to the lambda as part of standard request. But this is NOT verified with the API team due to lag development. If the mapping does not work, it should be augmented to include `{
+
     "context" : {
+
+        "cognito:preferred_role" : "$context.authorizer.claims.cognito:preferred_role"
+
+    }
+
+}`
+

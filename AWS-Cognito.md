@@ -86,3 +86,30 @@ To retrieve a Cognito Identity:
 
 `var identityId = AWS.config.credentials.identityId;`
 
+# API Gateway Integration
+Currently the gateway authorization and role base access control is not implemented due to insufficient development of the client and api. But the following has been tested and verified working.
+
+## Setup Authorizers
+
+## Manual Method
+In left side tab of API Gateway **Authorizer** - **Create New Authorizer** type in name for authorizer, choose **Cognito** as **Type**, choose **Cognito User Pool**, **Token Source** is the key for authorizer that client uses in the request headers.
+
+### Script Method
+See script method section of the Method Request Integration below.
+
+## Method Request Integration
+### Manual Method
+In each of the method of the API, go to **Method Request** - **Settings** - **Authorization** choose the **Cognito user pool Authorizer** that you want to use (by name)
+
+Left the OAuth Scopes as empty.
+
+### Script Method
+`authorizer_enable_apiGateway_cognito.py` is setup for both creating a new authorizer and attach the authorizer of all methods of the gateway. The default authorizer name is `prod-api-authorizer`, for each gateway authorizer name must be unique, so if the gateway already has an authorizer of the default name, either name your new authorizer something else, or delete the old one.
+
+# API(Lambda) Integration
+## Over View
+Some of the RBAC cannot be implemented by API Gateway Integration and user pool associated IAM roles, but require the corresponding API lambda function implementing the RBAC based on the IAM role passed. Since user can join multiple groups and hence have many IAM roles associated with it. The role for RBAC lambda functions should look for is the `cognito:preferred_role`  in the request authentication code.
+
+## Passing Role to Lambdas
+The current request mapping should pass the `cognito:preferred_role` to the lambda as part of standard request. But this is NOT verified with the API team due to lag development. If the mapping does not work, it should be augmented to include `{
+    "context" : {

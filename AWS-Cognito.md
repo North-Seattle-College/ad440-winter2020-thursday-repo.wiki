@@ -111,7 +111,8 @@ Left the OAuth Scopes as empty.
 Some of the RBAC cannot be implemented by API Gateway Integration and user pool associated IAM roles, but require the corresponding API lambda function implementing the RBAC based on the IAM role passed. Since user can join multiple groups and hence have many IAM roles associated with it. The role for RBAC lambda functions should look for is the `cognito:preferred_role`  in the request authentication code.
 
 ## Passing Role to Lambdas
-The current request mapping should pass the `cognito:preferred_role` to the lambda as part of standard request. But this is NOT verified with the API team due to lag development. If the mapping does not work, it should be augmented to include `{
+The current request mapping should pass the `cognito:preferred_role` to the lambda as part of standard request. But this is NOT verified with the API team due to lag development. If the mapping does not work, it should be augmented to include 
+
 
     "context" : {
 
@@ -119,5 +120,4 @@ The current request mapping should pass the `cognito:preferred_role` to the lamb
 
     }
 
-}`
 

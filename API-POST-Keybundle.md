@@ -1,8 +1,8 @@
 # Swagger 
 [Swagger API Doc](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
-# Test Linke
-[POST/Keybundle](https://api.2edusite.com/feature-sprint2/property/1/keybundle/)
-https://api.2edusite.com/feature-sprint2/property/1/keybundle/
+# Test Link
+[POST/Keybundle](https://api.2edusite.com/dev/property/1/keybundle/)
+ https://api.2edusite.com/dev/property/1/keybundle/
 
 # Post Body is in JSON raw format: 
 ** keybundle id is not automatically generated and must be included in the post body

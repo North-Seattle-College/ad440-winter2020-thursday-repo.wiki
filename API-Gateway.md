@@ -29,7 +29,8 @@ API Gateways acts as a "front door" for application to access data, business log
 6. Choose **Create API**
 
 ## Script Method
-This section will be filled in the future.
+[Swagger under this link](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0#/default/updatePropertyKeybundle) is used by go to **Resources** under the **Action** dropdown select import.
+
 
 # HTTP Method Based Calls of Lambda Functions
 ## Manual Method

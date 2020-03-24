@@ -13,12 +13,17 @@ To use, this requires knowledge of database and/or
 ## Path
 ### PUT /keybundle/{keybundle_id}
 During development we can reach this at:
+_Deprecated
 - [Dev endpoint for example `{:keybundle}`](https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle/1)
-- [Feature endpoint - sprint2 - example `{:keybundle}`](https://api.2edusite.com/feature-sprint2/keybundle/102)
+- [Feature endpoint - sprint2 - example `{:keybundle}`](https://api.2edusite.com/feature-sprint2/keybundle/102)_
+- [Feature endpoint - sprint5 - example `{:keybundle}`](https://api.2edusite.com/feature-sprint5/keybundle/101)
 
 
 During sprint2 our function lives at:
 - [AWS Lambda](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions/feature-sprint2-deya?tab=configuration)
+
+During sprint5 our function lives at:
+- [AWS Lambda](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions/feature-sprint5-api-keybundle_id-put?tab=configuration)
 
 ***
 ## Data
@@ -34,7 +39,7 @@ If no due date is entered, it will add 14 days to checkout date as `keybundle_du
 >        { 
 >          "keyholder_id": 1, 
 >          "keybundle_status_id": 2, 
->          "keybundle_id": 3,
+>          "keybundle_id": 101,
 >          "keybundle_checkout_date": "2020-02-01 23:40:01",
 >          "keybundle_due_date": "2020-02-13 23:40:01"
 >        }

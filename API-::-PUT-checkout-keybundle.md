@@ -26,6 +26,8 @@ During sprint2 our function lives at:
 #### Required Parameters: 
 * in path - :keybundle_id
 * in body - JSON with the values for `keyholder_id`, `keybundle_status_id`, and `keybundle_id` to be updated as well as properly formatted dates
+NOTE: If no checkout date entered, function will take today's date as `keybundle_checkout_date`. 
+If no due date is entered, it will add 14 days to checkout date as `keybundle_due_date`.
 
 [example]:
 

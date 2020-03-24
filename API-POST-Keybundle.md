@@ -12,16 +12,21 @@ Data types and example JSON below:
 * keybundle_status_id INT(11)
 * property_id (INT 11)
 * keyholder_id (INT 11)
+* keybundle_checkout_date (YYYYMMDD)
+* keybundle_due_date (YYYYMMDD)
 
 {
-'keybundle_id':'5', 
-'keybundle_status': '1', 
-'property_id': '1',
-'keyholder_id':'1'
+	"keybundle_id": 444451,
+	"keybundle_status_id": 5,
+	"property_id": 2,
+	"keyholder_id": 1,
+	"keybundle_checkout_date": 20200328,
+	"keybundle_due_date": 20201216
 }
 
 # Out
 200 OK if successful
+400 Bad Request
 
 # How to test in Postman: 
 * Enter in Params for database connection

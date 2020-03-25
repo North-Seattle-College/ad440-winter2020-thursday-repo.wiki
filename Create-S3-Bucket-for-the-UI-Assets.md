@@ -1,7 +1,7 @@
 ## Introduction
-UI needs specific image files to be accessible from a S3 bucket. This page defines how the files will be made available now and in future builds.
+UI needs specific image files to be accessible from an S3 bucket. This page defines how the files will be made available now and in future builds.
 ## Prerequisites
-Sign-up for and have access to necessary resources, e.g. Cognito.
+Sign-up for and have access to necessary resources, e.g. S3.
 S3 buckets for development (www-dev.2edusite.com) and production (www.2edusite.com).
 ## S3 Bucket Characteristics
 1. Content is not deleted with each build

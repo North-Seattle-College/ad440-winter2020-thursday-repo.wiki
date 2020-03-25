@@ -207,3 +207,6 @@ If new error code currently is not a part of the list above needs to be added, o
 
 ## Script Method
 Run cors_enable_apiGateway.py in ./Automation/api_gateway/ 
+
+## Alternative Implementation as of 03/25/2020
+Due to problem in backend implementation of response keyword to actual header in Lambda functions, an alternative method for status code handling is implemented by having only 200 code for each method, and implementing a mapping template on the response side. This mapping template will read through the response the api is sending back, and find keywords which triggers overwrite in the gateway response status code. This implementation should not effect the frontend development as the api can be accessed normally. And while it has some potential short comings (as the mapping are no way inclusive of all cases, the error response fall through the mapping may have 200 status attached), it will make the backend status code handling possible. It is recommended to revert back to the original standard method (code is only commented out in the script) once the backend developers find the way to implementing their response header correctly. 

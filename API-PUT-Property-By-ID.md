@@ -1,12 +1,13 @@
 ### Swagger API documentation
 https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
 ### POST /property
- [https://api.2edusite.com/feature-sprint3/property/{property_id}](https://api.2edusite.com/feature-sprint3/property/47)
+ [https://api.2edusite.com/feature-sprint5/property/{property_id}](https://api.2edusite.com/feature-sprint5/property/2)
 
 ##  #PUT /property/{property_id}	
 In: 
-* json with property info
 * existing property with property_id must be in path
+* json with property data
+
 
 Updating to property requires 7 field values with specific data types. 
 
@@ -32,13 +33,15 @@ Updating to property requires 7 field values with specific data types.
 
 ***    
 Out:
-* 200: property updated
-* 404: Property id Not found
+* 200 status returned: updated property record
+* 400 status returned: Bad Request !
+* 404 status returned: Not Found ! (property_id not found)
+* 500 status returned: Server Error !
 ****
 ## Test Request using Postman
-* In a new tab, Select POST and copy and paste https://api.2edusite.com/feature-sprint3/property/{property_id} into the url bar.
+* In a new tab, Select PUT and copy and paste https://api.2edusite.com/feature-sprint5/property/{property_id} into the url bar.
 * Click Body then click RAW, in the orange text to the right, select JSON.
-* Write the test code in the text box. 
-* Click Send!
-* You able to see if it successfully updated by revisiting the link. 
+* Write the test code (like example above) in the text box. 
+* Click send!
+* If property was updated the response shows updated property. If there was an error, the response will display an error message. 
 

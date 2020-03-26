@@ -1,7 +1,7 @@
 ### Swagger API documentation
 https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
 ### POST /property
- [https://api.2edusite.com/feature-sprint5/property/](https://api.2edusite.com/feature-sprint5/property/)
+ [https://api.2edusite.com/dev/property](https://api.2edusite.com/dev/property/)
 
 ##  #POST /property	
 In: 

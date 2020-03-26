@@ -45,7 +45,7 @@ There are four key steps that we will need to follow in order to deploy our lamb
 
 1. Locate all the lambdas and create a list to deploy:
 - To do this we will walk the whole API directory structure looking for sub directories that contain and index.js file.  If there is an index.js file we know we have reached an individual lambda function.  We will add that directory's path to our list of lambdas to deploy.
-- Once we have our list of directories with lambdas to deploy, we will generate the names of our lambdas from the directory path.  For instance, if the directory looks like ./API/keyholder/id/get, then the name of the lambda function will be dev-keyholder_id-get for the development environment and prod-keyholder_id-get for the production environment.  
+- Once we have our list of directories with lambdas to deploy, we will generate the names of our lambdas from the directory path.  For instance, if the directory looks like ./API/keyholder/id/get, then the name of the lambda function will prod-keyholder_id-get for the production environment.  
 **for each lambda we will need to do the following**
 2. run npm install in the directory of the lambda function:
 We will need to install all the libraries that enable our lambda function to operate properly. 
@@ -53,3 +53,6 @@ We will need to install all the libraries that enable our lambda function to ope
 Simply zipping the file with python and uploading to AWS is not enough, it must be byte encoded.  We will create a byte encoded zip file of all the contents in a particular lambdas directory.
 4. Deploy the lambda function:
 Lastly we will use boto3 to connect with AWS and deploy our lambda function.  First we will update the function.  As of Sprint4 that is all we will do.  Though eventually we will want to try to update the function, if it doesn't exist yet, then we will want to create it.  
+
+**_Note on Sprint 5 Lambda Deployment_**
+Changes to the development branch will be deployed to the production environment.

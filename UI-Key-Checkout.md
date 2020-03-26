@@ -2,7 +2,9 @@ This wiki page describes the Key Checkout component.
 
 The component can be found in the Components folder in KeyCheckout.js
 
-The component does not currently require any props to work.
+The component does not currently require any props to work, but under normal operations it will have limited function if it does not at least receive allKeys.
+
+The component renders a relatively simple form that, on submit, sends an API PUT call. As of writing the the PUT call reports success but does not actually update the database.
 
 The component will accept optional props:
 **allKeys** - An array containing all the keys, used for the modal selector.

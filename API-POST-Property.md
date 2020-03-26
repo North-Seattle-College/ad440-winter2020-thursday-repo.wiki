@@ -7,6 +7,7 @@ https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
 In: 
 * json with property info
 * property_id is auto-incremented and shouldn't be included. 
+* Make sure that the field values are the correct length and match the specific data type. 
 
 Posting to property requires 7 field values with specific data types. 
 

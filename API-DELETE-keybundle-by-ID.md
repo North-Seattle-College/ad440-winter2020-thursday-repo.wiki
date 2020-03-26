@@ -10,7 +10,7 @@ This function will delete a keybundle from the database by the keybundle_id in t
 ## Path
 ### DELETE /keybundle/{keybundle_id}
 Please don't actually run this unless you want to delete something.
--  https://api.2edusite.com/feature-sprint3/keybundle/{your keybundle_id here}
+-  https://api.2edusite.com/feature-sprint5/keybundle/{your keybundle_id here}
 
 ***
 ## Data
@@ -22,7 +22,7 @@ Please don't actually run this unless you want to delete something.
 ***    
 ### Output
 #### Status codes:
-* 200: keybundle deleted
-* 400: bad input
-* 404: keybundle not found
+* 200: "Default keybundle_id 444473 deleted"
+* 400: "Bad Request "
+* 404: "Not Found "
 

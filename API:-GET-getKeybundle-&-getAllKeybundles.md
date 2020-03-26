@@ -5,11 +5,14 @@ https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4
 
 for all keybundles:
 
-GET https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle
+GET https://api.2edusite.com/feature-sprint5/keybundle?limit=4&skip=1
+
+* limit: number of keybundles to get
+* skip: number of keybundles to skip over starting from earliest
 
 for a specific keybundle id:
 
-GET https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/dev/keybundle/{keyid}
+GET https://api.2edusite.com/feature-sprint5/keybundle/{keybundle_id}
 
 ### Out:
 200: keybundle retreived

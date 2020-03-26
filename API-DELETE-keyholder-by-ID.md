@@ -5,7 +5,8 @@
 DELETE/Keyholder: https://api.2edusite.com/feature-sprint5/keyholder/{keyholder_id}
 
 
-# Delete input is in the url path and should be included as seen in the test link above. 
+# In
+The keyholder_id you wish to delete should be included in the url path as seen in the test link above. 
 Example: https://api.2edusite.com/feature-sprint5/keyholder/7 (where "7" is the id of the keyholder you want to delete)
 
 # Out

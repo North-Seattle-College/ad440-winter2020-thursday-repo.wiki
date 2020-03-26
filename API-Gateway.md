@@ -120,8 +120,14 @@ Method request allows you to set up how your API is parsing the http communicati
 deploy via swagger
 
 # Mapping Template
+## Integration Request
 Used the following template: [How to create a Request object for your Lambda event from API Gateway](https://kennbrodhagen.net/2015/12/06/how-to-create-a-request-object-for-your-lambda-event-from-api-gateway/)
 for generic passing of request from API gateway to Lambda functions.
+
+A single line `{"statusCode":sc}` is used for OPTION method, sc being an integer status code which is setup in OPTION's response method and integration.
+
+## Integration Response
+See the alternative method section of the status code handling section below for details.
 
 # Logging
 Logging for API gateway is provided by 3 separate services: CloudWatch (execution logging and access logging), CloudTrail logs API Gateway API management operations, and AWS X-Ray which allows developer trace latency issues with APIs. CloudTrail require no setup.

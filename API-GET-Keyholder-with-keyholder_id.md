@@ -2,7 +2,7 @@
 [Swagger API Doc](https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0)
 
 # Test Link
-https://ez9pmaodek.execute-api.us-west-2.amazonaws.com/feature-sprint5/keyholder/1
+https://api.2edusite.com/feature-sprint5/keyholder/1
 
 # GET Path
 * Remember that keyholder id is automatically generated

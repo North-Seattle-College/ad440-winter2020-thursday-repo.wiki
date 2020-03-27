@@ -61,9 +61,10 @@ JSON data being updated with request in body
 
 
 >        { 
->          "keyholder_id": 1, 
->          "keybundle_id": 3,
->          "keybundle_status_id": 1,
+>          "keybundle_id": 111,
+>          "keybundle_status_id": 2,
+>          "property_id": 2,
+>          "keyholder_id": 1,
 >          "keybundle_checkout_date": "2020-02-01 23:40:01",
 >          "keybundle_due_date": "2020-02-13 23:40:01"
 >        }

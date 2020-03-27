@@ -10,7 +10,7 @@ example
 >          "last_name": "xyz", 
 >          "email": "abc@email.com", 
 >          "phone": "111222333", 
->          "keyholder_id": 1 
+>          "keyholder_type_id": 1 
 >        }
 
 ## Out:

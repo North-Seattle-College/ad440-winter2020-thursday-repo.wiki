@@ -1,7 +1,7 @@
 ### Swagger API documentation
 https://app.swaggerhub.com/apis/UnTamedLaw/keymanagement/4.0
 ### POST /keyholder
- https://api.2edusite.com/feature-sprint2/keyholder
+ https://api.2edusite.com/feature-sprint5/keyholder
 ## In:
 **json with keyholder info**
 example
@@ -10,7 +10,7 @@ example
 >          "last_name": "xyz", 
 >          "email": "abc@email.com", 
 >          "phone": "111222333", 
->          "keyholder_type": "cleaner" 
+>          "keyholder_id": 1 
 >        }
 
 ## Out:
